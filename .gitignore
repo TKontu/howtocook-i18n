@@ -23,3 +23,10 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Reconcile-loop runtime state
+.agent-runs/
+HANDOFF.md
+*.pid
+*.sock
+.claude/settings.local.json

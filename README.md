@@ -101,6 +101,13 @@ This repo holds the **tooling**; the translated recipes live in your **HowToCook
 - [ ] Glossary extraction pass over the full corpus
 - [ ] English index / site generation
 
+## Development workflow
+
+Work runs in short rounds using [Reconcile-loop](https://github.com/TKontu/Reconcile-loop): start a
+session with `/takeoff`, then `/plan-round`. The rules are in [`AGENTS.md`](./AGENTS.md) and
+[`SPEC.md`](./SPEC.md), the backlog is [`TODO.md`](./TODO.md), and the check is
+`python3 -m unittest discover -s tests`.
+
 ## Contributing
 
 Issues and pull requests are welcome — glossary additions and prompt improvements
