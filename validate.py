@@ -4,6 +4,8 @@ Usage: python validate.py --repo ../HowToCook"""
 import argparse, re
 from pathlib import Path
 
+from translate import fixed_text_ok, steps_match, visible_text
+
 HAN = re.compile(r'[\u3400-\u4dbf\u4e00-\u9fff]')
 FULLWIDTH = re.compile(r'[\uff01-\uff5e\u3000-\u303f]')
 IMG = re.compile(r'!\[[^\]]*\]\([^)]*\)')
@@ -20,9 +22,13 @@ def check(en: Path):
         s = zh.read_text(encoding="utf-8")
         if len(IMG.findall(t)) != len(IMG.findall(s)):
             p.append("image-count")
+        if not steps_match(t, s):
+            p.append("step-count")
+        if not fixed_text_ok(t, s):
+            p.append("fixed-text")
     if "dishes" in en.parts and H2.findall(t) != CANON:
         p.append("headers")
-    body = MDLINK.sub("", IMG.sub("", t))
+    body = visible_text(t)
     if HAN.search(body):
         p.append("residual-zh")
     if FULLWIDTH.search(body):
