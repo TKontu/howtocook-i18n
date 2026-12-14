@@ -43,29 +43,7 @@ state.json                   source path and hash -> id, output hash, model, sta
 `<id>` is made from the first English name, then never changes, even if the recipe is renamed. An
 importer reads `index.json`, fetches recipes whose hash changed and drops ids that are gone.
 
-Draft of a recipe file (FMT-1 settles it; fields follow Kyokki's RC1 tables):
-
-```json
-{
-  "format": 1,
-  "id": "cola-chicken-wings",
-  "name": "Cola Chicken Wings",
-  "name_zh": "可乐鸡翅",
-  "category": "meat_dish",
-  "difficulty": 3,
-  "calories_kcal": 960,
-  "yield": {"text": "1 plate", "servings": null},
-  "ingredients": [
-    {"key": "light-soy-sauce", "name": "light soy sauce", "name_zh": "生抽", "text": "15 g light soy sauce",
-     "amount": 15, "amount_max": null, "unit": "g", "per_serving": false,
-     "optional": false, "note": null}
-  ],
-  "steps": [{"order": 1, "text": "...", "timer_min_s": 120, "timer_max_s": 120}],
-  "notes": ["..."],
-  "images": ["images/cola-chicken-wings/1.jpg"],
-  "source": {"path": "dishes/meat_dish/可乐鸡翅.md", "commit": "<sha>"}
-}
-```
+The exact fields, the rules for importers and three samples are in [format 1](format-1/README.md).
 
 - **Programs match on the ingredient key; names can change.** Each ingredient has a permanent `key`.
   `ingredients.json` gives its preferred English name, other English names ("scallion", "spring

@@ -12,4 +12,5 @@ Status and dependencies live in [TODO.md](../../TODO.md).
 - Acceptance: a failing test first, using model output with a reworded closing line and
   "Estimated Calories:"; afterwards the output is canonical, and a missing or reworded line fails
   validation. `python3 -m unittest discover -s tests` passes. Offline, no model.
-- Evidence / residuals: to be filled in after execution.
+- Evidence / residuals: fixed on branch `fix/labels-and-validation`; tests failed before and pass after. Rerun on
+  the saved pilot output: 17 of 20 recipes pass, 3 are now flagged for Chinese image captions.

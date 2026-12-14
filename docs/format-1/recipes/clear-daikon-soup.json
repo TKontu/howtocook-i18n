@@ -1,0 +1,184 @@
+{
+  "format": 1,
+  "id": "clear-daikon-soup",
+  "name": "Clear Daikon Soup",
+  "name_zh": "白萝卜丝清汤",
+  "category": "soup",
+  "description": "A light, refreshing and quick home-style vegetable soup. Daikon is rich in water and vitamin C, turns soft and sweet when cooked, and is very low in calories. It is very easy to make and cooks in about 10 minutes.",
+  "difficulty": 1,
+  "calories_kcal": 65,
+  "yield": {
+    "portions": 1,
+    "people": 2
+  },
+  "ingredients": [
+    {
+      "key": "daikon",
+      "name": "daikon",
+      "name_zh": "白萝卜",
+      "text": "200 g daikon",
+      "source_text": "白萝卜 200g",
+      "amount": 200,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "water",
+      "name": "water",
+      "name_zh": "饮用水",
+      "text": "800 ml drinking water",
+      "source_text": "饮用水 800ml",
+      "amount": 800,
+      "amount_max": null,
+      "unit": "ml",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "salt",
+      "name": "salt",
+      "name_zh": "食盐",
+      "text": "3 g salt",
+      "source_text": "食盐 3g",
+      "amount": 3,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "white-pepper",
+      "name": "ground white pepper",
+      "name_zh": "白胡椒粉",
+      "text": "2 g ground white pepper",
+      "source_text": "白胡椒粉 2g",
+      "amount": 2,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "msg",
+      "name": "MSG",
+      "name_zh": "味精",
+      "text": "3 g MSG",
+      "source_text": "味精 3g",
+      "amount": 3,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "lard",
+      "name": "lard",
+      "name_zh": "猪油",
+      "text": "3 g lard (or 3 g sesame oil)",
+      "source_text": "猪油 3g（或芝麻香油 3g）",
+      "amount": 3,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": [
+        {
+          "key": "sesame-oil",
+          "name": "sesame oil",
+          "name_zh": "芝麻香油",
+          "amount": 3,
+          "amount_max": null,
+          "unit": "g"
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "grater"
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "text": "Peel the daikon, grate it into fine shreds and set aside.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 2,
+      "text": "Add 800 ml of drinking water to a pot together with the shredded daikon.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 3,
+      "text": "Add 3 g of salt, 2 g of ground white pepper and 3 g of MSG, and stir well with a spoon.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 4,
+      "text": "Bring to a boil over high heat.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 5,
+      "text": "Once boiling, turn down to medium-low heat and simmer for 5 minutes, until the daikon is soft and translucent.",
+      "details": [],
+      "timer_min_s": 300,
+      "timer_max_s": 300,
+      "recipes": []
+    },
+    {
+      "number": 6,
+      "text": "Before turning off the heat, add 3 g of lard (or 3 g of sesame oil), stir well, then turn off the heat and serve.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    }
+  ],
+  "notes": [
+    "Starting the daikon in cold water brings out its natural sweetness and drives off its raw, pungent smell.",
+    "For a softer texture, extend the cooking time in step 5 to 8 minutes.",
+    "If you like the aroma of scallion, sprinkle in 5 g of chopped scallion after serving."
+  ],
+  "images": [],
+  "source": {
+    "path": "dishes/soup/白萝卜丝清汤.md",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1"
+  }
+}

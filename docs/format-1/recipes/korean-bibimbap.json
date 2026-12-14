@@ -1,0 +1,316 @@
+{
+  "format": 1,
+  "id": "korean-bibimbap",
+  "name": "Korean Bibimbap",
+  "name_zh": "韩式拌饭",
+  "category": "staple",
+  "description": "A colorful Korean home-style dish with many textures: a sweet and spicy sauce coats rice, vegetables, beef and a soft-yolk egg, and everything is mixed together before eating. The vegetables provide vitamins and fiber, and the beef and egg add high-quality protein. It is simple to make but has several prep steps, and takes about 45 minutes from prep to table.",
+  "difficulty": 3,
+  "calories_kcal": 1080,
+  "yield": {
+    "portions": 1,
+    "people": null
+  },
+  "ingredients": [
+    {
+      "key": "cooked-rice",
+      "name": "cooked rice",
+      "name_zh": "米饭",
+      "text": "1 bowl of cooked rice (400 g)",
+      "source_text": "米饭 1 碗 (400g)",
+      "amount": 400,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [
+        {
+          "amount": 1,
+          "unit": "bowl"
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "key": "egg",
+      "name": "egg",
+      "name_zh": "鸡蛋",
+      "text": "1 egg",
+      "source_text": "鸡蛋 1 颗",
+      "amount": 1,
+      "amount_max": null,
+      "unit": "piece",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "hot-pot-beef",
+      "name": "thinly sliced beef",
+      "name_zh": "火锅牛肉卷",
+      "text": "6 rolls of thinly sliced beef (60 g)",
+      "source_text": "火锅牛肉卷 6 卷 60g",
+      "amount": 60,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [
+        {
+          "amount": 6,
+          "unit": "roll"
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "key": "bean-sprouts",
+      "name": "bean sprouts",
+      "name_zh": "豆芽",
+      "text": "1 handful of bean sprouts (80 g)",
+      "source_text": "豆芽 1 把 80g",
+      "amount": 80,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [
+        {
+          "amount": 1,
+          "unit": "handful"
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "key": "mushroom",
+      "name": "mushroom",
+      "name_zh": "蘑菇",
+      "text": "50 g mushrooms",
+      "source_text": "蘑菇 50g",
+      "amount": 50,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "carrot",
+      "name": "carrot",
+      "name_zh": "胡萝卜",
+      "text": "1/4 carrot",
+      "source_text": "胡萝卜 1/4 根",
+      "amount": 0.25,
+      "amount_max": null,
+      "unit": "piece",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "zucchini",
+      "name": "zucchini",
+      "name_zh": "西葫芦",
+      "text": "50 g zucchini",
+      "source_text": "西葫芦 50g",
+      "amount": 50,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "gochujang",
+      "name": "gochujang",
+      "name_zh": "韩式辣酱",
+      "text": "25 ml gochujang",
+      "source_text": "韩式辣酱 25ml",
+      "amount": 25,
+      "amount_max": null,
+      "unit": "ml",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "lemon-lime-soda",
+      "name": "lemon-lime soda",
+      "name_zh": "雪碧",
+      "text": "2 bottle caps of lemon-lime soda (20 ml)",
+      "source_text": "雪碧  2 瓶盖, 20ml",
+      "amount": 20,
+      "amount_max": null,
+      "unit": "ml",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [
+        {
+          "amount": 2,
+          "unit": "bottle cap"
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "key": "sesame-seeds",
+      "name": "sesame seeds",
+      "name_zh": "芝麻",
+      "text": "10 g sesame seeds",
+      "source_text": "芝麻 10g",
+      "amount": 10,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "sesame-oil",
+      "name": "sesame oil",
+      "name_zh": "芝麻油",
+      "text": "20 ml sesame oil",
+      "source_text": "芝麻油 20ml",
+      "amount": 20,
+      "amount_max": null,
+      "unit": "ml",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "light-soy-sauce",
+      "name": "light soy sauce",
+      "name_zh": "生抽",
+      "text": "15 ml light soy sauce",
+      "source_text": "生抽 15ml",
+      "amount": 15,
+      "amount_max": null,
+      "unit": "ml",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    }
+  ],
+  "equipment": [],
+  "steps": [
+    {
+      "number": 1,
+      "text": "Wash and shred the vegetables, then stir-fry them in a pan until soft and remove.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 2,
+      "text": "Bring water to a boil and blanch the beef until just cooked, about 3 minutes, then remove.",
+      "details": [],
+      "timer_min_s": 180,
+      "timer_max_s": 180,
+      "recipes": []
+    },
+    {
+      "number": 3,
+      "text": "Fry a soft-yolk egg.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": [
+        {
+          "id": null,
+          "name": "soft-yolk egg",
+          "source_path": "dishes/breakfast/溏心蛋.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "text": "Put the cooked rice in a bowl, then turn it out upside down into a large bowl.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": [
+        {
+          "id": null,
+          "name": "rice cooked in a rice cooker",
+          "source_path": "dishes/staple/米饭/电饭煲蒸米饭.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "Arrange the vegetables and beef in a circle on top of the rice, and put the fried egg in the middle.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 6,
+      "text": "Prepare the sauce.",
+      "details": [
+        "10 ml gochujang (sweet and spicy) + 5 ml light soy sauce + 2 bottle caps of lemon-lime soda (sugar-free works if you are watching your weight) + 10 g sesame seeds + 5 ml sesame oil.",
+        "Stir the sauce. You can add more light soy sauce and salt."
+      ],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 7,
+      "text": "Pour the sauce over the arranged bowl.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    }
+  ],
+  "notes": [
+    "This is a very simple dish. The process is a little fiddly, but mixing the vegetables, meat, rice and sauce together makes for a very satisfying meal.",
+    "If you care about presentation, use a stone or clay pot instead of an ordinary bowl."
+  ],
+  "images": [
+    {
+      "path": "images/korean-bibimbap/1.png",
+      "alt": "Korean bibimbap"
+    }
+  ],
+  "source": {
+    "path": "dishes/staple/韩式拌饭/韩式拌饭.md",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1"
+  }
+}

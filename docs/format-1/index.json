@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "upstream_commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+  "ingredients_sha256": "0ed8fe5c66d8a89258483921ff421e8d5478bee11c7006a38d9ac88e3bb18bbb",
+  "recipes": [
+    {
+      "id": "clear-daikon-soup",
+      "name": "Clear Daikon Soup",
+      "category": "soup",
+      "status": "ok",
+      "sha256": "88f00cac9297a3b1ffcc7acf2ead29387a933b4651d1c499736cb45810743633"
+    },
+    {
+      "id": "korean-bibimbap",
+      "name": "Korean Bibimbap",
+      "category": "staple",
+      "status": "ok",
+      "sha256": "51f2dc64cbf79cc4a80c7b15cddbbd5124ed3d82847eb8f987bcabb84402d309"
+    },
+    {
+      "id": "scrambled-eggs-with-tomatoes",
+      "name": "Scrambled Eggs with Tomatoes",
+      "category": "vegetable_dish",
+      "status": "ok",
+      "sha256": "ea66448ed6341114ca0d75a7560244ca2014ca711e0503b8df620bdcc252890b"
+    }
+  ]
+}
