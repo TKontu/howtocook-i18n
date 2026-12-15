@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "id": "scrambled-eggs-with-tomatoes",
+  "name": "Scrambled Eggs with Tomatoes",
+  "name_zh": "西红柿炒鸡蛋",
+  "category": "vegetable_dish",
+  "description": "A sweet-and-sour home-style dish of tender eggs coated in soft, juicy tomatoes, and a classic taste of the Chinese family table. Eggs provide high-quality protein, and tomatoes are rich in vitamin C and lycopene. The steps are simple and the ingredients easy to find, so it suits beginners. It takes about 15 minutes from prep to plate.",
+  "difficulty": 2,
+  "calories_kcal": 252,
+  "yield": {
+    "portions": 1,
+    "people": 1
+  },
+  "ingredients": [
+    {
+      "key": "tomato",
+      "name": "tomato",
+      "name_zh": "西红柿",
+      "text": "1 tomato (about 180 g)",
+      "source_text": "西红柿 = 1 个（约 180g） * 份数",
+      "amount": 180,
+      "amount_max": null,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": "about",
+      "also": [
+        {
+          "amount": 1,
+          "unit": "piece"
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "key": "egg",
+      "name": "egg",
+      "name_zh": "鸡蛋",
+      "text": "1.5 eggs, rounded up for the total",
+      "source_text": "鸡蛋 = 1.5 个 * 份数，向上取整",
+      "amount": 1.5,
+      "amount_max": null,
+      "unit": "piece",
+      "per": null,
+      "round": "up",
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "cooking-oil",
+      "name": "cooking oil",
+      "name_zh": "食用油",
+      "text": "4 ml cooking oil per egg",
+      "source_text": "食用油 = 4ml * 鸡蛋/个",
+      "amount": 4,
+      "amount_max": null,
+      "unit": "ml",
+      "per": "egg",
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "salt",
+      "name": "salt",
+      "name_zh": "盐",
+      "text": "1.5-2 g salt",
+      "source_text": "盐 = 1.5-2g * 份数",
+      "amount": 1.5,
+      "amount_max": 2,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": false,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "sugar",
+      "name": "sugar",
+      "name_zh": "糖",
+      "text": "0-2 g sugar (optional)",
+      "source_text": "糖 = 0-2g * 份数",
+      "amount": 0,
+      "amount_max": 2,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": true,
+      "note": null,
+      "also": [],
+      "alternatives": []
+    },
+    {
+      "key": "scallion",
+      "name": "scallion",
+      "name_zh": "葱花",
+      "text": "0-10 g chopped scallion (optional)",
+      "source_text": "葱花 = 0-10g * 份数",
+      "amount": 0,
+      "amount_max": 10,
+      "unit": "g",
+      "per": null,
+      "round": null,
+      "optional": true,
+      "note": "chopped",
+      "also": [],
+      "alternatives": []
+    }
+  ],
+  "equipment": [],
+  "steps": [
+    {
+      "number": 1,
+      "text": "Wash the tomatoes.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 2,
+      "text": "Optional: peel the tomatoes.",
+      "details": [
+        "Scald the skin with boiling water, then put the tomatoes in cold water and peel off the skin."
+      ],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 3,
+      "text": "Remove the stems and cut the tomatoes into pieces no more than 4 cm on each side. These are the \"tomato pieces\".",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 4,
+      "text": "Crack the eggs into a bowl, add 1 g of salt per portion and beat well. This is the \"beaten egg\".",
+      "details": [
+        "You can add 1 ml of vinegar to the eggs to remove any eggy smell and make them fluffier."
+      ],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 5,
+      "text": "Heat the pan and add the cooking oil.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 6,
+      "text": "When the oil is hot, pour in the beaten egg. Stir-fry until the egg sets and turns slightly yellow. This is the \"half-cooked egg\".",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 7,
+      "text": "Turn off the heat. Move the half-cooked egg to a plate, then turn the heat back on.",
+      "details": [
+        "Note: do not wash the pan."
+      ],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 8,
+      "text": "Add the tomato pieces. Press them with the spatula and stir-fry for 20 seconds, or until soft.",
+      "details": [],
+      "timer_min_s": 20,
+      "timer_max_s": 20,
+      "recipes": []
+    },
+    {
+      "number": 9,
+      "text": "Add the half-cooked egg to the pan and stir-fry until evenly mixed.",
+      "details": [
+        "You can add 10 ml of ketchup and 50 ml of water for more sauce.",
+        "You can also add other cooked meat and ingredients."
+      ],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 10,
+      "text": "Add the remaining salt, the sugar (optional, for a sweeter version) and the chopped scallion (optional), and stir-fry until evenly mixed.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    },
+    {
+      "number": 11,
+      "text": "Turn off the heat and serve.",
+      "details": [],
+      "timer_min_s": null,
+      "timer_max_s": null,
+      "recipes": []
+    }
+  ],
+  "notes": [
+    "There are many versions of this dish to suit different tastes, including:",
+    "Quick method: add the tomato pieces directly to the pan with the half-cooked egg, stir-fry together until the tomatoes are soft, then continue from step 10.",
+    "Instead of adding salt, add two drops of light soy sauce."
+  ],
+  "images": [],
+  "source": {
+    "path": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1"
+  }
+}

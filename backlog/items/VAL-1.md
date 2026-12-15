@@ -13,5 +13,5 @@ Status and dependencies live in [TODO.md](../../TODO.md).
 - Acceptance: a failing test first for each case in each of the two functions, plus a test that
   Chinese in link and image targets still passes; then
   `python3 -m unittest discover -s tests` passes. Offline, no model.
-- Evidence / residuals: to be filled in after execution. Not yet run against real recipes; that needs
-  a content fork.
+- Evidence / residuals: fixed on branch `fix/labels-and-validation`; tests failed before and pass after. Rerun on
+  the saved pilot output: 17 of 20 recipes pass, 3 are now flagged for Chinese image captions.

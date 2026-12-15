@@ -29,6 +29,12 @@ IMG = re.compile(r'!\[[^\]]*\]\([^)]*\)')
 MDLINK = re.compile(r'(?<!\!)\[[^\]]+\]\(([^)]+)\)')
 H2 = re.compile(r'^##\s+(.+)$', re.M)
 
+STEP = re.compile(r'^\s*\d+[.)]\s', re.M)
+DIFFICULTY_ZH = re.compile(r'^预估烹饪难度：\s*(★+)', re.M)
+CALORIES_ZH = re.compile(r'^预估卡路里：\s*(\d+)\s*大卡', re.M)
+CLOSING_ZH = "如果您遵循本指南的制作流程而发现有问题或可以改进的流程，请提出 Issue 或 Pull request 。"
+GLOSSARY = Path(__file__).resolve().parent / "glossary.json"
+
 CANON_H2 = ["Required Ingredients and Tools", "Portions", "Steps", "Additional Notes"]
 
 
@@ -89,9 +95,33 @@ def normalize(text: str, boilerplate: dict) -> str:
         r'^##\s+(Steps?|Instructions?|Operation|Method).*$': "## Steps",
         r'^##\s+(Additional|Extra|Notes?|Tips?).*$': "## Additional Notes",
     }
+    # The model usually translates the labels and closing line itself, in its own words.
+    fixes[r'^Estimated\b[^:\n]*\bdifficulty\s*:\s*(?=★)'] = boilerplate["预估烹饪难度："]
+    fixes[r'^Estimated\b[^:\n]*\bcalories\s*:\s*(?=\d)'] = boilerplate["预估卡路里："]
+    fixes[r'^If you\b.*\bIssues?\b.*\bPull Requests?\b.*$'] = boilerplate[CLOSING_ZH]
     for pat, rep in fixes.items():
-        text = re.sub(pat, rep, text, flags=re.M)
+        text = re.sub(pat, rep, text, flags=re.M | re.I)
     return text
+
+
+def visible_text(text: str) -> str:
+    """Text a reader sees: link labels and image alt text stay, their targets go."""
+    return re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', text)
+
+
+def steps_match(text: str, src: str) -> bool:
+    return len(STEP.findall(text)) == len(STEP.findall(src))
+
+
+def fixed_text_ok(text: str, src: str) -> bool:
+    """Every fixed line of the source appears in English, word for word and with its value."""
+    b, _ = load_glossary(GLOSSARY)
+    want = [b["预估烹饪难度："] + stars for stars in DIFFICULTY_ZH.findall(src)]
+    want += [f'{b["预估卡路里："]}{n} kcal' for n in CALORIES_ZH.findall(src)]
+    if CLOSING_ZH in src:
+        want.append(b[CLOSING_ZH])
+    lines = [line.strip() for line in text.splitlines()]
+    return all(w in lines for w in want)
 
 
 def english_name(text: str) -> str:
@@ -106,8 +136,12 @@ def validate(text: str, src: str):
         problems.append(f"headers={h2} (want {CANON_H2})")
     if len(IMG.findall(text)) != len(IMG.findall(src)):
         problems.append("image count changed")
+    if not steps_match(text, src):
+        problems.append("numbered step count changed")
+    if not fixed_text_ok(text, src):
+        problems.append("fixed text missing or reworded")
     # residual Chinese in *visible* text (ignore link/image targets)
-    stripped = MDLINK.sub("", IMG.sub("", text))
+    stripped = visible_text(text)
     if HAN.search(stripped):
         problems.append("residual Chinese text")
     if FULLWIDTH.search(stripped):

@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "ingredients": {
+    "tomato": {
+      "name": "tomato",
+      "other_names": [],
+      "names_zh": [
+        "西红柿",
+        "番茄"
+      ]
+    },
+    "egg": {
+      "name": "egg",
+      "other_names": [],
+      "names_zh": [
+        "鸡蛋"
+      ]
+    },
+    "cooking-oil": {
+      "name": "cooking oil",
+      "other_names": [
+        "vegetable oil"
+      ],
+      "names_zh": [
+        "食用油"
+      ]
+    },
+    "salt": {
+      "name": "salt",
+      "other_names": [
+        "table salt"
+      ],
+      "names_zh": [
+        "盐",
+        "食盐",
+        "食用盐"
+      ]
+    },
+    "sugar": {
+      "name": "sugar",
+      "other_names": [],
+      "names_zh": [
+        "糖"
+      ]
+    },
+    "scallion": {
+      "name": "scallion",
+      "other_names": [
+        "spring onion",
+        "green onion"
+      ],
+      "names_zh": [
+        "葱花",
+        "小葱"
+      ]
+    },
+    "daikon": {
+      "name": "daikon",
+      "other_names": [
+        "white radish",
+        "mooli"
+      ],
+      "names_zh": [
+        "白萝卜"
+      ]
+    },
+    "water": {
+      "name": "water",
+      "other_names": [],
+      "names_zh": [
+        "水",
+        "饮用水"
+      ]
+    },
+    "white-pepper": {
+      "name": "ground white pepper",
+      "other_names": [],
+      "names_zh": [
+        "白胡椒粉"
+      ]
+    },
+    "msg": {
+      "name": "MSG",
+      "other_names": [
+        "monosodium glutamate"
+      ],
+      "names_zh": [
+        "味精"
+      ]
+    },
+    "lard": {
+      "name": "lard",
+      "other_names": [],
+      "names_zh": [
+        "猪油"
+      ]
+    },
+    "sesame-oil": {
+      "name": "sesame oil",
+      "other_names": [],
+      "names_zh": [
+        "芝麻油",
+        "芝麻香油",
+        "香油"
+      ]
+    },
+    "cooked-rice": {
+      "name": "cooked rice",
+      "other_names": [],
+      "names_zh": [
+        "米饭"
+      ]
+    },
+    "hot-pot-beef": {
+      "name": "thinly sliced beef",
+      "other_names": [
+        "hot pot beef",
+        "shaved beef"
+      ],
+      "names_zh": [
+        "火锅牛肉卷"
+      ]
+    },
+    "bean-sprouts": {
+      "name": "bean sprouts",
+      "other_names": [],
+      "names_zh": [
+        "豆芽"
+      ]
+    },
+    "mushroom": {
+      "name": "mushroom",
+      "other_names": [],
+      "names_zh": [
+        "蘑菇"
+      ]
+    },
+    "carrot": {
+      "name": "carrot",
+      "other_names": [],
+      "names_zh": [
+        "胡萝卜"
+      ]
+    },
+    "zucchini": {
+      "name": "zucchini",
+      "other_names": [
+        "courgette"
+      ],
+      "names_zh": [
+        "西葫芦"
+      ]
+    },
+    "gochujang": {
+      "name": "gochujang",
+      "other_names": [
+        "Korean chili paste"
+      ],
+      "names_zh": [
+        "韩式辣酱"
+      ]
+    },
+    "lemon-lime-soda": {
+      "name": "lemon-lime soda",
+      "other_names": [
+        "Sprite"
+      ],
+      "names_zh": [
+        "雪碧"
+      ]
+    },
+    "sesame-seeds": {
+      "name": "sesame seeds",
+      "other_names": [],
+      "names_zh": [
+        "芝麻"
+      ]
+    },
+    "light-soy-sauce": {
+      "name": "light soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "生抽"
+      ]
+    }
+  }
+}

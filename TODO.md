@@ -13,7 +13,8 @@ This is the only backlog. Items with an ID are ready for a round; their detail i
 ## Next
 Order and results are in [the sync plan](docs/sync-pipeline-plan.md). Each item gets its
 detail file before it is planned into a round.
-- [ ] **FMT-1** Recipe format 1. Depends on: nothing.
+- [ ] **FMT-1** Recipe format 1. Draft, checker and [three samples](docs/format-1/README.md) exist; open until
+      the operator has read the samples and Kyokki has tried the import. Depends on: nothing.
 - [ ] **LLM-1** Use llama-swap, with lease and unload. Depends on: nothing; ranked after FMT-1.
 - [ ] **ING-1** Reviewed ingredient dictionary. Depends on: FMT-1, LLM-1.
 - [ ] **OUT-1** Checked JSON and Markdown output. Depends on: TXT-1, VAL-1, FMT-1, ING-1.
