@@ -2,6 +2,28 @@
 
 Phased checklist. Each phase ends in a state you can stop at safely.
 
+This is the only backlog. Items with an ID are ready for a round; their detail is in `backlog/items/`.
+
+## Ready
+- [ ] **TXT-1** Labels and closing line are identical in every file
+      ([detail](backlog/items/TXT-1.md)). Depends on: nothing.
+- [ ] **VAL-1** Validation catches flattened steps and Chinese link text
+      ([detail](backlog/items/VAL-1.md)). Depends on: nothing.
+
+## Next
+Order and results are in [the sync plan](docs/sync-pipeline-plan.md). Each item gets its
+detail file before it is planned into a round.
+- [ ] **FMT-1** Recipe format 1. Depends on: nothing.
+- [ ] **LLM-1** Use llama-swap, with lease and unload. Depends on: nothing; ranked after FMT-1.
+- [ ] **ING-1** Reviewed ingredient dictionary. Depends on: FMT-1, LLM-1.
+- [ ] **OUT-1** Checked JSON and Markdown output. Depends on: TXT-1, VAL-1, FMT-1, ING-1.
+- [ ] **RUN-1** First full translation, 20 recipes read by the operator. Depends on: OUT-1.
+- [ ] **SYNC-1** Change detection and update mode. Depends on: OUT-1.
+- [ ] **SYNC-2** Daily job, publishing and watchdog. Depends on: RUN-1, SYNC-1.
+
+These items replace the phases below ([decision 0001](docs/decisions/0001-structured-english-output.md)),
+which are kept only for reference.
+
 ## Phase 0 — Setup
 - [ ] Create the **toolkit repo** (this code) on GitHub.
 - [ ] **Fork** `Anduin2017/HowToCook` for the content; clone the fork.

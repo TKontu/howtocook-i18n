@@ -24,28 +24,14 @@ checks, not as a starting point.
 
 ## 2. Repository topology
 
-Two repositories with distinct responsibilities:
+Set by [decision 0001](docs/decisions/0001-structured-english-output.md); details are in the
+[sync plan](docs/sync-pipeline-plan.md).
 
-1. **Toolkit repo (new, you own it).** The pipeline: `translate.py`, `validate.py`,
-   `glossary.json`, this `ARCHITECTURE.md`, `TODO.md`, `README.md`. Reusable,
-   small, no recipe content.
-2. **Content fork (fork of HowToCook).** The translated recipes, produced by
-   running the toolkit. Configured with the original as an `upstream` remote so
-   deltas can be pulled and re-translated.
-
-```
-toolkit-repo/                      content-fork/ (fork of Anduin2017/HowToCook)
-  translate.py                       dishes/
-  validate.py                          meat_dish/
-  refine.py            ─ runs on ─>      可乐鸡翅.md       (original, untouched)
-  glossary.json                          可乐鸡翅.en.md    (generated)
-  manifest.json (state)              tips/
-  ARCHITECTURE.md / TODO.md          remote: upstream -> Anduin2017/HowToCook
-```
-
-Output uses **sibling `*.en.md` files** in the same directory as each source, so
-relative image paths keep resolving with zero rewriting and no filename slug map
-is needed. Filenames stay Chinese; the English dish name lives in the H1.
+1. **Toolkit repo (this one).** Pipeline code, glossary, ingredient dictionary and corrections. No
+   recipe content.
+2. **Content fork (`TKontu/HowToCook-EN`).** `master` is an exact copy of upstream. The generated
+   `english` branch holds one JSON and one Markdown file per recipe, under permanent English ids,
+   plus `index.json` and `ingredients.json`.
 
 ## 3. Why this corpus is easy to validate
 
@@ -57,6 +43,9 @@ translated **deterministically** and the same template is a near-perfect
 **validation oracle**.
 
 ## 4. Pipeline (quality-first, multi-pass)
+
+Changed by decision 0001: stages 4 and 5 are optional and not planned now, stage 9 is replaced by
+links between recipe ids, stage 10 is `index.json`, and stage 11 is the daily job in the sync plan.
 
 ```
             ┌─────────────────────────────────────────────────────────┐
@@ -136,6 +125,9 @@ content hash detects changed/added recipes; only those re-enter the pipeline.
 
 ## 6. State and idempotency
 
+This describes today's `translate.py`. The daily job replaces it with `state.json` on the `english`
+branch (see the sync plan).
+
 `manifest.json` keys each source path to `{hash, status, out, name_en, problems,
 passes, secs}`. Re-running skips unchanged `ok` files and reprocesses anything
 whose source hash changed or that needs review. This is what makes both the
@@ -147,6 +139,6 @@ quality iterations and the upstream syncs cheap and repeatable.
 |---|---|---|
 | `glossary.json` | boilerplate (deterministic) + terms (prompt-injected) | seed exists, expand in Stage 1 |
 | `translate.py` | discovery, draft, normalize, validate, manifest, link-rewrite | working (draft path) |
-| `refine.py` | self-critique/refinement + back-translation | **to build (Stage 4–5)** |
+| `refine.py` | self-critique/refinement + back-translation | optional, not planned (decision 0001) |
 | `validate.py` | standalone QA report | working |
-| `build_index.py` | English index/site generation | to build (Stage 10) |
+| `build_index.py` | English index/site generation | replaced by `index.json` (decision 0001) |

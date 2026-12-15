@@ -1,0 +1,14 @@
+# Reconcile-loop pack: https://github.com/TKontu/Reconcile-loop @ 6d411f3 (MIT, see .agent/LICENSE)
+[project]
+architecture = "ARCHITECTURE.md"
+backlog = "TODO.md"
+item_details = "backlog/items"
+decisions = "docs/decisions"
+default_branch = "main"
+
+[verification]
+command = ["python3", "-m", "unittest", "discover", "-s", "tests"]
+environment = "offline; standard library only; no model server and no content fork"
+
+[policy]
+merge_authority = "operator (TKontu); executors and planner never merge"
