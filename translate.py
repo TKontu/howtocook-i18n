@@ -11,17 +11,20 @@ Per file:
   5. write sibling <name>.en.md  (relative image paths keep working untouched)
 Second pass: rewrite internal *.md cross-links to *.en.md.
 
-LLM backend = local Ollama (http://localhost:11434). Swap call_llm() for any
-local server (llama.cpp, vLLM, LM Studio) — it just takes/returns a string.
+LLM backend = local llama-swap (OpenAI-compatible /v1/chat/completions) with gq
+lease and targeted per-model unload; Ollama (/api/chat) remains available via
+--backend ollama.
 
 Usage:
-  python translate.py --repo ../HowToCook --model qwen2.5:14b-instruct
+  python translate.py --repo ../HowToCook --model qwen3.8-27b-hq
   python translate.py --repo ../HowToCook --dry-run        # no LLM, tests plumbing
   python translate.py --repo ../HowToCook --limit 10       # pilot on 10 files
   python translate.py --repo ../HowToCook --rewrite-links  # run link pass only
 """
 import argparse, hashlib, json, re, sys, time, urllib.request
 from pathlib import Path
+
+import llm
 
 HAN = re.compile(r'[\u3400-\u4dbf\u4e00-\u9fff]')
 FULLWIDTH = re.compile(r'[\uff01-\uff5e\u3000-\u303f]')  # full-width punct/space
@@ -70,7 +73,16 @@ def build_prompt(terms: dict):
     )
 
 
-def call_llm(system: str, user: str, model: str, host: str) -> str:
+def call_llm(
+    system: str,
+    user: str,
+    model: str,
+    host: str,
+    api_key: str = "",
+    backend: str = "llama-swap",
+) -> str:
+    if backend == "llama-swap":
+        return llm.call_chat(system, user, model=model, host=host, api_key=api_key)
     body = json.dumps({
         "model": model,
         "messages": [{"role": "system", "content": system},
@@ -78,7 +90,7 @@ def call_llm(system: str, user: str, model: str, host: str) -> str:
         "stream": False,
         "options": {"temperature": 0},
     }).encode()
-    req = urllib.request.Request(f"{host}/api/chat", data=body,
+    req = urllib.request.Request(f"{host.rstrip('/')}/api/chat", data=body,
                                  headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=600) as r:
         return json.loads(r.read())["message"]["content"].strip()
@@ -153,13 +165,17 @@ def out_path(src: Path) -> Path:
     return src.with_suffix(".en.md")
 
 
-def translate_file(src: Path, system, boilerplate, model, host, dry):
+def translate_file(src: Path, system, boilerplate, model, host, dry,
+                   api_key: str = "", backend: str = "llama-swap"):
     raw = src.read_text(encoding="utf-8")
     if dry:
         # plumbing test: just run deterministic boilerplate, leave the rest
         text = normalize(raw, boilerplate)
     else:
-        text = normalize(call_llm(system, raw, model, host), boilerplate)
+        text = normalize(
+            call_llm(system, raw, model, host, api_key=api_key, backend=backend),
+            boilerplate,
+        )
     problems = validate(text, raw)
     out_path(src).write_text(text, encoding="utf-8")
     return raw, text, problems
@@ -184,17 +200,22 @@ def rewrite_links(repo: Path):
     print(f"link pass: rewrote links in {n} files")
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True)
-    ap.add_argument("--model", default="qwen2.5:14b-instruct")
-    ap.add_argument("--host", default="http://localhost:11434")
+    ap.add_argument("--backend", choices=["llama-swap", "ollama"], default="llama-swap")
+    ap.add_argument("--model", default="qwen3.8-27b-hq")
+    ap.add_argument("--host", default="")
+    ap.add_argument("--env-file", default=str(Path(__file__).resolve().parent / ".env"))
+    ap.add_argument("--lease-est", default="15m")
+    ap.add_argument("--no-lease", action="store_true")
+    ap.add_argument("--no-unload", action="store_true")
     ap.add_argument("--glossary", default="glossary.json")
     ap.add_argument("--manifest", default="manifest.json")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--rewrite-links", action="store_true")
-    a = ap.parse_args()
+    a = ap.parse_args(argv)
     repo = Path(a.repo)
 
     if a.rewrite_links:
@@ -212,31 +233,68 @@ def main():
     if a.limit:
         files = files[:a.limit]
 
-    done = failed = skipped = 0
-    for i, src in enumerate(files, 1):
+    pending = []
+    skipped = 0
+    for src in files:
         rel = str(src.relative_to(repo))
         h = sha(src.read_text(encoding="utf-8"))
         rec = manifest.get(rel)
         if rec and rec.get("hash") == h and rec.get("status") == "ok":
-            skipped += 1; continue
-        t0 = time.time()
-        try:
-            raw, text, problems = translate_file(src, system, boilerplate,
-                                                 a.model, a.host, a.dry_run)
-            status = "ok" if not problems else "needs_review"
-            manifest[rel] = {"hash": h, "status": status,
-                             "out": str(out_path(src).relative_to(repo)),
-                             "name_en": english_name(text), "problems": problems,
-                             "secs": round(time.time() - t0, 1)}
-            done += 1 if status == "ok" else 0
-            failed += 1 if problems else 0
-            flag = "OK " if not problems else "REV"
-            print(f"[{i}/{len(files)}] {flag} {rel}  {problems if problems else ''}")
-        except Exception as e:
-            manifest[rel] = {"hash": h, "status": "error", "error": str(e)}
-            failed += 1
-            print(f"[{i}/{len(files)}] ERR {rel}: {e}")
-        mpath.write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
+            skipped += 1
+        else:
+            pending.append((src, rel, h))
+
+    if a.backend == "llama-swap":
+        host, api_key = llm.resolve_config(host=a.host, env_file=Path(a.env_file))
+    else:
+        host = (a.host or "http://localhost:11434").rstrip("/")
+        api_key = ""
+
+    done = failed = 0
+
+    def run_batch(active_model: str):
+        nonlocal done, failed
+        for i, (src, rel, h) in enumerate(pending, 1):
+            t0 = time.time()
+            try:
+                raw, text, problems = translate_file(
+                    src, system, boilerplate, active_model, host, a.dry_run,
+                    api_key=api_key, backend=a.backend,
+                )
+                status = "ok" if not problems else "needs_review"
+                manifest[rel] = {"hash": h, "status": status,
+                                 "out": str(out_path(src).relative_to(repo)),
+                                 "name_en": english_name(text), "problems": problems,
+                                 "secs": round(time.time() - t0, 1)}
+                done += 1 if status == "ok" else 0
+                failed += 1 if problems else 0
+                flag = "OK " if not problems else "REV"
+                print(f"[{i}/{len(pending)}] {flag} {rel}  {problems if problems else ''}")
+            except Exception as e:
+                manifest[rel] = {"hash": h, "status": "error", "error": str(e)}
+                failed += 1
+                print(f"[{i}/{len(pending)}] ERR {rel}: {e}")
+            mpath.write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+    if pending and not a.dry_run and a.backend == "llama-swap":
+        with llm.GpuLease(
+            a.model,
+            estimate=a.lease_est,
+            note=f"translate {len(pending)} files",
+            enabled=not a.no_lease,
+        ) as active_model:
+            try:
+                run_batch(active_model)
+            finally:
+                if not a.no_unload:
+                    try:
+                        unloaded = llm.unload_model(active_model, host, api_key=api_key)
+                        if unloaded:
+                            print(f"unloaded: {', '.join(unloaded)}")
+                    except Exception as e:
+                        print(f"warning: unload failed: {e}", file=sys.stderr)
+    elif pending:
+        run_batch(a.model)
 
     print(f"\ndone={done} needs_review/err={failed} skipped={skipped}")
     print("Next: review flagged files in manifest, then: "
