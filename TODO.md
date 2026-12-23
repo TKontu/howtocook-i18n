@@ -21,7 +21,7 @@ detail file before it is planned into a round.
 - [x] **OUT-1** Checked JSON and Markdown output ([detail](backlog/items/OUT-1.md)). Depends on: TXT-1, VAL-1, FMT-1, ING-1.
 - [ ] **RUN-1** First full translation, 20 recipes read by the operator. Depends on: OUT-1.
 - [x] **SYNC-1** Change detection and update mode ([detail](backlog/items/SYNC-1.md)). Depends on: OUT-1.
-- [ ] **SYNC-2** Daily job, publishing and watchdog. Depends on: RUN-1, SYNC-1.
+- [ ] **SYNC-2** Daily job, publishing and watchdog ([detail](backlog/items/SYNC-2.md); `scripts/daily_sync.sh` and `docs/fork-watchdog.yml` ready, awaiting `RUN-1` before enabling cron/push). Depends on: RUN-1, SYNC-1.
 
 These items replace the phases below ([decision 0001](docs/decisions/0001-structured-english-output.md)),
 which are kept only for reference.
