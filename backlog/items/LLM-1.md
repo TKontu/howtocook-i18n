@@ -18,6 +18,4 @@ Status and dependencies live in [TODO.md](../../TODO.md).
   translation or on `--dry-run`. `python3 -m unittest discover -s tests` passes offline.
 - Evidence / residuals: implemented on branch `feat/llm-1-llama-swap` (`llm.py`, `translate.py`,
   `.env.example`, `tests/test_llm.py`). Local offline gate passes (`python3 -m unittest discover -s
-  tests`: 30 tests OK). Live `llama-swap` + `gq` smoke run skipped: untracked `.env` with
-  `LLAMASWAP_API_KEY` is absent in this checkout. Remains open (partial) until a 1-recipe live run
-  against `llama-swap` under a `gq` lease is observed.
+  tests`: 30 tests OK). Live smoke run seen (2026-12-22): `python3 translate.py --repo /tmp/howtocook-smoke --model qwen4-35b-a3b-iq4 --limit 1 --lease-est 5m` on `dishes/soup/西红柿鸡蛋汤.md` → `Tomato Egg Drop Soup` (`status: ok`, `problems: []`, `45.6s` incl. cold load, targeted unload `c0.qwen4-35b-a3b-iq4`, `gq` lease released cleanly, GPU 1 back to `0.0/24 GB`).
