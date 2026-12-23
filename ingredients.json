@@ -1,0 +1,4944 @@
+{
+  "format": 1,
+  "ingredients": {
+    "tomato": {
+      "name": "tomato",
+      "other_names": [],
+      "names_zh": [
+        "西红柿",
+        "番茄",
+        "西红柿一个"
+      ]
+    },
+    "egg": {
+      "name": "egg",
+      "other_names": [],
+      "names_zh": [
+        "鸡蛋",
+        "新鲜鸡蛋",
+        "无菌鸡蛋",
+        "蛋"
+      ]
+    },
+    "cooking-oil": {
+      "name": "cooking oil",
+      "other_names": [
+        "vegetable oil"
+      ],
+      "names_zh": [
+        "食用油",
+        "油",
+        "植物油",
+        "食用植物油",
+        "食用油或酥油"
+      ]
+    },
+    "salt": {
+      "name": "salt",
+      "other_names": [
+        "table salt"
+      ],
+      "names_zh": [
+        "盐",
+        "食盐",
+        "食用盐",
+        "精盐",
+        "盐巴",
+        "炒料：盐"
+      ]
+    },
+    "sugar": {
+      "name": "sugar",
+      "other_names": [],
+      "names_zh": [
+        "糖",
+        "白糖",
+        "白砂糖",
+        "白砂糖或冰糖",
+        "白糖 or 冰糖"
+      ]
+    },
+    "scallion": {
+      "name": "scallion",
+      "other_names": [
+        "spring onion",
+        "green onion"
+      ],
+      "names_zh": [
+        "葱花",
+        "小葱",
+        "葱",
+        "香葱",
+        "青葱",
+        "葱段",
+        "小葱花",
+        "2cm 两段葱段",
+        "小香葱",
+        "葱末"
+      ]
+    },
+    "daikon": {
+      "name": "daikon",
+      "other_names": [
+        "white radish",
+        "mooli"
+      ],
+      "names_zh": [
+        "白萝卜"
+      ]
+    },
+    "water": {
+      "name": "water",
+      "other_names": [],
+      "names_zh": [
+        "水",
+        "饮用水",
+        "清水",
+        "50 ml 清水"
+      ]
+    },
+    "white-pepper": {
+      "name": "ground white pepper",
+      "other_names": [],
+      "names_zh": [
+        "白胡椒粉"
+      ]
+    },
+    "msg": {
+      "name": "MSG",
+      "other_names": [
+        "monosodium glutamate"
+      ],
+      "names_zh": [
+        "味精",
+        "味素"
+      ]
+    },
+    "lard": {
+      "name": "lard",
+      "other_names": [],
+      "names_zh": [
+        "猪油",
+        "熟猪油",
+        "纯猪油"
+      ]
+    },
+    "sesame-oil": {
+      "name": "sesame oil",
+      "other_names": [],
+      "names_zh": [
+        "芝麻油",
+        "芝麻香油",
+        "香油",
+        "麻油"
+      ]
+    },
+    "cooked-rice": {
+      "name": "cooked rice",
+      "other_names": [],
+      "names_zh": [
+        "米饭"
+      ]
+    },
+    "hot-pot-beef": {
+      "name": "thinly sliced beef",
+      "other_names": [
+        "hot pot beef",
+        "shaved beef"
+      ],
+      "names_zh": [
+        "火锅牛肉卷",
+        "肥牛卷",
+        "肥牛",
+        "肥牛片"
+      ]
+    },
+    "bean-sprouts": {
+      "name": "bean sprouts",
+      "other_names": [],
+      "names_zh": [
+        "豆芽",
+        "绿豆芽"
+      ]
+    },
+    "mushroom": {
+      "name": "mushroom",
+      "other_names": [],
+      "names_zh": [
+        "蘑菇"
+      ]
+    },
+    "carrot": {
+      "name": "carrot",
+      "other_names": [],
+      "names_zh": [
+        "胡萝卜",
+        "红萝卜",
+        "胡箩卜"
+      ]
+    },
+    "zucchini": {
+      "name": "zucchini",
+      "other_names": [
+        "courgette"
+      ],
+      "names_zh": [
+        "西葫芦"
+      ]
+    },
+    "gochujang": {
+      "name": "gochujang",
+      "other_names": [
+        "Korean chili paste"
+      ],
+      "names_zh": [
+        "韩式辣酱"
+      ]
+    },
+    "lemon-lime-soda": {
+      "name": "lemon-lime soda",
+      "other_names": [
+        "Sprite"
+      ],
+      "names_zh": [
+        "雪碧"
+      ]
+    },
+    "sesame-seeds": {
+      "name": "sesame seeds",
+      "other_names": [],
+      "names_zh": [
+        "芝麻",
+        "白芝麻",
+        "白熟芝麻",
+        "芝麻粒"
+      ]
+    },
+    "light-soy-sauce": {
+      "name": "light soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "生抽",
+        "生抽酱油"
+      ]
+    },
+    "shaoxing-wine": {
+      "name": "Shaoxing wine",
+      "other_names": [
+        "Chinese cooking wine"
+      ],
+      "names_zh": [
+        "料酒"
+      ]
+    },
+    "dark-soy-sauce": {
+      "name": "dark soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "老抽",
+        "老抽酱油"
+      ]
+    },
+    "fresh-ginger": {
+      "name": "fresh ginger",
+      "other_names": [],
+      "names_zh": [
+        "姜",
+        "生姜",
+        "姜末",
+        "姜片",
+        "老姜",
+        "两片姜片",
+        "姜各",
+        "生姜片",
+        "生姜末"
+      ]
+    },
+    "garlic": {
+      "name": "garlic",
+      "other_names": [],
+      "names_zh": [
+        "大蒜",
+        "蒜",
+        "蒜头",
+        "蒜瓣",
+        "蒜末",
+        "蒜蓉"
+      ]
+    },
+    "oyster-sauce": {
+      "name": "oyster sauce",
+      "other_names": [],
+      "names_zh": [
+        "蚝油",
+        "耗油"
+      ]
+    },
+    "onion": {
+      "name": "onion",
+      "other_names": [],
+      "names_zh": [
+        "洋葱",
+        "葱头",
+        "洋葱或红葱头",
+        "白洋葱"
+      ]
+    },
+    "starch": {
+      "name": "starch",
+      "other_names": [],
+      "names_zh": [
+        "淀粉"
+      ]
+    },
+    "chicken-seasoning-powder": {
+      "name": "chicken seasoning powder",
+      "other_names": [
+        "chicken bouillon powder"
+      ],
+      "names_zh": [
+        "鸡精",
+        "鸡精：可选",
+        "鸡粉"
+      ]
+    },
+    "soy-sauce": {
+      "name": "soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "酱油",
+        "调味料: 酱油"
+      ]
+    },
+    "star-anise": {
+      "name": "star anise",
+      "other_names": [],
+      "names_zh": [
+        "八角",
+        "大料",
+        "八角三小片"
+      ]
+    },
+    "bay-leaf": {
+      "name": "bay leaf",
+      "other_names": [],
+      "names_zh": [
+        "香叶",
+        "全香料：月桂叶",
+        "月桂叶"
+      ]
+    },
+    "ground-black-pepper": {
+      "name": "ground black pepper",
+      "other_names": [],
+      "names_zh": [
+        "胡椒粉",
+        "黑胡椒",
+        "黑胡椒粉",
+        "黑椒",
+        "黑胡椒碎",
+        "其他调味料：胡椒粉",
+        "黑椒粉"
+      ]
+    },
+    "cilantro": {
+      "name": "cilantro",
+      "other_names": [
+        "fresh coriander",
+        "Chinese parsley"
+      ],
+      "names_zh": [
+        "香菜",
+        "香菜一颗"
+      ]
+    },
+    "bell-pepper": {
+      "name": "bell pepper",
+      "other_names": [
+        "green bell pepper"
+      ],
+      "names_zh": [
+        "青椒",
+        "甜椒",
+        "菜椒",
+        "菜椒和甜椒"
+      ]
+    },
+    "leek": {
+      "name": "leek",
+      "other_names": [],
+      "names_zh": [
+        "大葱"
+      ]
+    },
+    "doubanjiang": {
+      "name": "doubanjiang",
+      "other_names": [
+        "broad bean paste",
+        "chili bean paste"
+      ],
+      "names_zh": [
+        "豆瓣酱",
+        "郫县豆瓣酱",
+        "郫县豆瓣",
+        "郫县红油豆瓣酱"
+      ]
+    },
+    "dried-chili-pepper": {
+      "name": "dried chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "干辣椒",
+        "干线椒",
+        "干红椒"
+      ]
+    },
+    "rock-sugar": {
+      "name": "rock sugar",
+      "other_names": [
+        "rock candy"
+      ],
+      "names_zh": [
+        "冰糖"
+      ]
+    },
+    "potato": {
+      "name": "potato",
+      "other_names": [],
+      "names_zh": [
+        "土豆"
+      ]
+    },
+    "vinegar": {
+      "name": "vinegar",
+      "other_names": [],
+      "names_zh": [
+        "醋"
+      ]
+    },
+    "bird-s-eye-chili": {
+      "name": "bird's eye chili",
+      "other_names": [
+        "xiao mi la"
+      ],
+      "names_zh": [
+        "小米辣",
+        "小米椒"
+      ]
+    },
+    "cassia-bark": {
+      "name": "cassia bark",
+      "other_names": [
+        "Chinese cinnamon"
+      ],
+      "names_zh": [
+        "桂皮",
+        "肉桂皮"
+      ]
+    },
+    "milk": {
+      "name": "milk",
+      "other_names": [],
+      "names_zh": [
+        "牛奶",
+        "全脂牛奶",
+        "冷牛奶",
+        "纯牛奶"
+      ]
+    },
+    "sichuan-peppercorn": {
+      "name": "Sichuan peppercorn",
+      "other_names": [],
+      "names_zh": [
+        "花椒",
+        "花椒粒",
+        "花椒 or 麻椒",
+        "花椒：可选",
+        "红花椒"
+      ]
+    },
+    "pork-belly": {
+      "name": "pork belly",
+      "other_names": [],
+      "names_zh": [
+        "五花肉",
+        "带皮五花肉",
+        "猪五花肉",
+        "带皮猪五花肉",
+        "主料：五花肉",
+        "主料：大肉",
+        "五花肉薄片",
+        "五花肉条"
+      ]
+    },
+    "butter": {
+      "name": "butter",
+      "other_names": [],
+      "names_zh": [
+        "黄油",
+        "无盐黄油",
+        "可选：黄油"
+      ]
+    },
+    "flour": {
+      "name": "flour",
+      "other_names": [
+        "wheat flour"
+      ],
+      "names_zh": [
+        "面粉",
+        "小麦粉"
+      ]
+    },
+    "five-spice-powder": {
+      "name": "five-spice powder",
+      "other_names": [],
+      "names_zh": [
+        "五香粉"
+      ]
+    },
+    "chinkiang-vinegar": {
+      "name": "Chinkiang vinegar",
+      "other_names": [
+        "black vinegar",
+        "Zhenjiang vinegar"
+      ],
+      "names_zh": [
+        "香醋"
+      ]
+    },
+    "tomato-sauce": {
+      "name": "tomato sauce",
+      "other_names": [
+        "ketchup"
+      ],
+      "names_zh": [
+        "番茄酱",
+        "茄汁",
+        "蕃茄酱"
+      ]
+    },
+    "potato-starch": {
+      "name": "potato starch",
+      "other_names": [],
+      "names_zh": [
+        "生粉",
+        "土豆淀粉"
+      ]
+    },
+    "lemon": {
+      "name": "lemon",
+      "other_names": [],
+      "names_zh": [
+        "柠檬"
+      ]
+    },
+    "cumin-powder": {
+      "name": "cumin powder",
+      "other_names": [],
+      "names_zh": [
+        "孜然粉",
+        "烧烤料或孜然粉"
+      ]
+    },
+    "ice-cubes": {
+      "name": "ice cubes",
+      "other_names": [],
+      "names_zh": [
+        "冰块",
+        "冰"
+      ]
+    },
+    "pork-spare-ribs": {
+      "name": "pork spare ribs",
+      "other_names": [],
+      "names_zh": [
+        "排骨"
+      ]
+    },
+    "eggplant": {
+      "name": "eggplant",
+      "other_names": [
+        "aubergine"
+      ],
+      "names_zh": [
+        "茄子"
+      ]
+    },
+    "beer": {
+      "name": "beer",
+      "other_names": [],
+      "names_zh": [
+        "啤酒",
+        "漓泉啤酒"
+      ]
+    },
+    "heavy-cream": {
+      "name": "heavy cream",
+      "other_names": [
+        "whipping cream"
+      ],
+      "names_zh": [
+        "淡奶油",
+        "125ml 淡奶油",
+        "重奶油"
+      ]
+    },
+    "beef": {
+      "name": "beef",
+      "other_names": [],
+      "names_zh": [
+        "牛肉"
+      ]
+    },
+    "cucumber": {
+      "name": "cucumber",
+      "other_names": [],
+      "names_zh": [
+        "黄瓜"
+      ]
+    },
+    "green-chili-pepper": {
+      "name": "green chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "青辣椒"
+      ]
+    },
+    "white-vinegar": {
+      "name": "white vinegar",
+      "other_names": [],
+      "names_zh": [
+        "白醋"
+      ]
+    },
+    "garlic-sprouts": {
+      "name": "garlic sprouts",
+      "other_names": [
+        "green garlic"
+      ],
+      "names_zh": [
+        "蒜苗"
+      ]
+    },
+    "pork": {
+      "name": "pork",
+      "other_names": [],
+      "names_zh": [
+        "猪肉"
+      ]
+    },
+    "chili-powder": {
+      "name": "chili powder",
+      "other_names": [
+        "red chili powder"
+      ],
+      "names_zh": [
+        "红辣椒粉",
+        "辣椒粉",
+        "辣椒面"
+      ]
+    },
+    "aged-vinegar": {
+      "name": "aged vinegar",
+      "other_names": [
+        "Shanxi aged vinegar"
+      ],
+      "names_zh": [
+        "陈醋",
+        "黑醋"
+      ]
+    },
+    "chili-pepper": {
+      "name": "chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "辣椒",
+        "辣椒：青椒或者红椒都可以"
+      ]
+    },
+    "dong-guo": {
+      "name": "dong guo",
+      "other_names": [
+        "angelica dahurica"
+      ],
+      "names_zh": [
+        "白芷"
+      ]
+    },
+    "thirteen-spice-powder": {
+      "name": "thirteen-spice powder",
+      "other_names": [
+        "13-spice blend"
+      ],
+      "names_zh": [
+        "十三香"
+      ]
+    },
+    "honey": {
+      "name": "honey",
+      "other_names": [],
+      "names_zh": [
+        "蜂蜜"
+      ]
+    },
+    "celery": {
+      "name": "celery",
+      "other_names": [],
+      "names_zh": [
+        "芹菜"
+      ]
+    },
+    "shiitake-mushroom": {
+      "name": "shiitake mushroom",
+      "other_names": [
+        "Chinese black mushroom"
+      ],
+      "names_zh": [
+        "香菇",
+        "冬菇"
+      ]
+    },
+    "turmeric-powder": {
+      "name": "turmeric powder",
+      "other_names": [],
+      "names_zh": [
+        "姜黄粉"
+      ]
+    },
+    "garam-masala": {
+      "name": "garam masala",
+      "other_names": [],
+      "names_zh": [
+        "印度综合香料粉"
+      ]
+    },
+    "soybean-paste": {
+      "name": "soybean paste",
+      "other_names": [],
+      "names_zh": [
+        "黄豆酱"
+      ]
+    },
+    "peanut-oil": {
+      "name": "peanut oil",
+      "other_names": [],
+      "names_zh": [
+        "花生油"
+      ]
+    },
+    "canola-oil": {
+      "name": "canola oil",
+      "other_names": [
+        "rapeseed oil"
+      ],
+      "names_zh": [
+        "菜籽油",
+        "菜油"
+      ]
+    },
+    "red-bell-pepper": {
+      "name": "red bell pepper",
+      "other_names": [],
+      "names_zh": [
+        "红椒"
+      ]
+    },
+    "ground-pork": {
+      "name": "ground pork",
+      "other_names": [
+        "minced pork"
+      ],
+      "names_zh": [
+        "猪肉末",
+        "猪肉馅"
+      ]
+    },
+    "olive-oil": {
+      "name": "olive oil",
+      "other_names": [],
+      "names_zh": [
+        "橄榄油"
+      ]
+    },
+    "boiling-water": {
+      "name": "boiling water",
+      "other_names": [],
+      "names_zh": [
+        "开水"
+      ]
+    },
+    "lettuce": {
+      "name": "lettuce",
+      "other_names": [],
+      "names_zh": [
+        "生菜"
+      ]
+    },
+    "cornstarch": {
+      "name": "cornstarch",
+      "other_names": [
+        "corn starch"
+      ],
+      "names_zh": [
+        "玉米淀粉"
+      ]
+    },
+    "clove": {
+      "name": "clove",
+      "other_names": [
+        "cloves"
+      ],
+      "names_zh": [
+        "丁香"
+      ]
+    },
+    "sesame-paste": {
+      "name": "sesame paste",
+      "other_names": [
+        "tahini",
+        "sesame butter"
+      ],
+      "names_zh": [
+        "芝麻酱"
+      ]
+    },
+    "bok-choy": {
+      "name": "bok choy",
+      "other_names": [
+        "Chinese greens"
+      ],
+      "names_zh": [
+        "青菜"
+      ]
+    },
+    "cilantro-powder": {
+      "name": "cilantro powder",
+      "other_names": [],
+      "names_zh": [
+        "香菜粉"
+      ]
+    },
+    "century-egg": {
+      "name": "century egg",
+      "other_names": [
+        "hundred-year egg",
+        "thousand-year egg"
+      ],
+      "names_zh": [
+        "皮蛋"
+      ]
+    },
+    "green-sichuan-peppercorn": {
+      "name": "green Sichuan peppercorn",
+      "other_names": [],
+      "names_zh": [
+        "青花椒"
+      ]
+    },
+    "sweet-bean-sauce": {
+      "name": "sweet bean sauce",
+      "other_names": [],
+      "names_zh": [
+        "甜面酱"
+      ]
+    },
+    "baby-cabbage": {
+      "name": "baby cabbage",
+      "other_names": [],
+      "names_zh": [
+        "娃娃菜"
+      ]
+    },
+    "cake-flour": {
+      "name": "cake flour",
+      "other_names": [
+        "low-gluten flour"
+      ],
+      "names_zh": [
+        "低筋面粉"
+      ]
+    },
+    "winter-melon": {
+      "name": "winter melon",
+      "other_names": [],
+      "names_zh": [
+        "冬瓜"
+      ]
+    },
+    "dried-tangerine-peel": {
+      "name": "dried tangerine peel",
+      "other_names": [
+        "chenpi"
+      ],
+      "names_zh": [
+        "陈皮"
+      ]
+    },
+    "chicken-thigh": {
+      "name": "chicken thigh",
+      "other_names": [
+        "boneless chicken thigh"
+      ],
+      "names_zh": [
+        "鸡腿肉",
+        "鸡腿",
+        "大鸡腿"
+      ]
+    },
+    "fermented-black-bean": {
+      "name": "fermented black bean",
+      "other_names": [
+        "douchi"
+      ],
+      "names_zh": [
+        "豆豉",
+        "阳江豆豉",
+        "豆鼓"
+      ]
+    },
+    "lean-meat": {
+      "name": "lean meat",
+      "other_names": [],
+      "names_zh": [
+        "瘦肉",
+        "猪瘦肉",
+        "纯瘦肉"
+      ]
+    },
+    "beef-brisket": {
+      "name": "beef brisket",
+      "other_names": [],
+      "names_zh": [
+        "牛腩"
+      ]
+    },
+    "tofu": {
+      "name": "tofu",
+      "other_names": [],
+      "names_zh": [
+        "豆腐",
+        "白豆腐"
+      ]
+    },
+    "all-purpose-flour": {
+      "name": "all-purpose flour",
+      "other_names": [],
+      "names_zh": [
+        "中筋面粉",
+        "普通面粉"
+      ]
+    },
+    "minced-meat": {
+      "name": "minced meat",
+      "other_names": [],
+      "names_zh": [
+        "肉末",
+        "肉沫",
+        "肉馅"
+      ]
+    },
+    "yogurt": {
+      "name": "yogurt",
+      "other_names": [],
+      "names_zh": [
+        "酸奶",
+        "原味酸奶"
+      ]
+    },
+    "ham-sausage": {
+      "name": "ham sausage",
+      "other_names": [],
+      "names_zh": [
+        "火腿肠"
+      ]
+    },
+    "corn-kernels": {
+      "name": "corn kernels",
+      "other_names": [],
+      "names_zh": [
+        "玉米粒",
+        "冷冻玉米粒",
+        "必备：玉米粒"
+      ]
+    },
+    "chili-oil": {
+      "name": "chili oil",
+      "other_names": [
+        "chili oil with flakes"
+      ],
+      "names_zh": [
+        "辣椒油",
+        "油泼辣子"
+      ]
+    },
+    "curry-cube": {
+      "name": "curry cube",
+      "other_names": [
+        "Japanese curry roux"
+      ],
+      "names_zh": [
+        "咖喱块"
+      ]
+    },
+    "vine-pepper-oil": {
+      "name": "green Sichuan pepper oil",
+      "other_names": [
+        "teng jiao oil"
+      ],
+      "names_zh": [
+        "藤椒油"
+      ]
+    },
+    "carp": {
+      "name": "carp",
+      "other_names": [],
+      "names_zh": [
+        "鲤鱼",
+        "剑骨鱼或鲤鱼"
+      ]
+    },
+    "hot-water": {
+      "name": "hot water",
+      "other_names": [],
+      "names_zh": [
+        "热水"
+      ]
+    },
+    "cold-water": {
+      "name": "cold water",
+      "other_names": [],
+      "names_zh": [
+        "冷水"
+      ]
+    },
+    "ham": {
+      "name": "ham",
+      "other_names": [],
+      "names_zh": [
+        "火腿"
+      ]
+    },
+    "glutinous-rice": {
+      "name": "glutinous rice",
+      "other_names": [
+        "sticky rice",
+        "sweet rice"
+      ],
+      "names_zh": [
+        "糯米"
+      ]
+    },
+    "red-dates": {
+      "name": "red dates",
+      "other_names": [
+        "jujube",
+        "dried red dates"
+      ],
+      "names_zh": [
+        "红枣"
+      ]
+    },
+    "bacon": {
+      "name": "bacon",
+      "other_names": [],
+      "names_zh": [
+        "培根"
+      ]
+    },
+    "dried-chili-flakes": {
+      "name": "dried chili flakes",
+      "other_names": [
+        "crushed red pepper"
+      ],
+      "names_zh": [
+        "干辣椒面",
+        "干辣椒碎",
+        "干辣椒粉"
+      ]
+    },
+    "ground-cardamom": {
+      "name": "ground cardamom",
+      "other_names": [],
+      "names_zh": [
+        "小豆蔻粉"
+      ]
+    },
+    "gin": {
+      "name": "gin",
+      "other_names": [],
+      "names_zh": [
+        "金酒"
+      ]
+    },
+    "cola": {
+      "name": "cola",
+      "other_names": [],
+      "names_zh": [
+        "可乐",
+        "可口可乐"
+      ]
+    },
+    "fennel-seed": {
+      "name": "fennel seed",
+      "other_names": [],
+      "names_zh": [
+        "小茴香"
+      ]
+    },
+    "wood-ear-mushroom": {
+      "name": "wood ear mushroom",
+      "other_names": [
+        "cloud ear fungus"
+      ],
+      "names_zh": [
+        "木耳"
+      ]
+    },
+    "chinese-sausage": {
+      "name": "Chinese sausage",
+      "other_names": [
+        "lap cheong"
+      ],
+      "names_zh": [
+        "腊肠",
+        "黔式腊肠"
+      ]
+    },
+    "corn": {
+      "name": "corn",
+      "other_names": [],
+      "names_zh": [
+        "玉米",
+        "粟米"
+      ]
+    },
+    "rice": {
+      "name": "rice",
+      "other_names": [],
+      "names_zh": [
+        "大米",
+        "米",
+        "江南米或北方大米"
+      ]
+    },
+    "shrimp": {
+      "name": "shrimp",
+      "other_names": [
+        "peeled shrimp"
+      ],
+      "names_zh": [
+        "虾仁",
+        "虾",
+        "海虾",
+        "大虾",
+        "鲜虾"
+      ]
+    },
+    "enoki-mushroom": {
+      "name": "enoki mushroom",
+      "other_names": [],
+      "names_zh": [
+        "金针菇",
+        "金菇"
+      ]
+    },
+    "meat": {
+      "name": "meat",
+      "other_names": [],
+      "names_zh": [
+        "肉"
+      ]
+    },
+    "rice-noodles": {
+      "name": "rice noodles",
+      "other_names": [],
+      "names_zh": [
+        "米粉"
+      ]
+    },
+    "green-beans": {
+      "name": "green beans",
+      "other_names": [
+        "string beans"
+      ],
+      "names_zh": [
+        "豆角",
+        "四季豆"
+      ]
+    },
+    "cauliflower": {
+      "name": "cauliflower",
+      "other_names": [],
+      "names_zh": [
+        "花菜",
+        "花椰菜"
+      ]
+    },
+    "sea-salt": {
+      "name": "sea salt",
+      "other_names": [],
+      "names_zh": [
+        "海盐"
+      ]
+    },
+    "white-wine": {
+      "name": "white wine",
+      "other_names": [],
+      "names_zh": [
+        "白葡萄酒"
+      ]
+    },
+    "steamed-fish-soy-sauce": {
+      "name": "steamed fish soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "蒸鱼豉油"
+      ]
+    },
+    "rice-cake": {
+      "name": "rice cake",
+      "other_names": [],
+      "names_zh": [
+        "年糕"
+      ]
+    },
+    "giant-river-prawn": {
+      "name": "giant river prawn",
+      "other_names": [
+        "Macrobrachium rosenbergii"
+      ],
+      "names_zh": [
+        "罗氏虾"
+      ]
+    },
+    "mustard": {
+      "name": "mustard",
+      "other_names": [],
+      "names_zh": [
+        "芥末"
+      ]
+    },
+    "firm-tofu": {
+      "name": "firm tofu",
+      "other_names": [],
+      "names_zh": [
+        "老豆腐"
+      ]
+    },
+    "black-peppercorns": {
+      "name": "black peppercorns",
+      "other_names": [],
+      "names_zh": [
+        "黑胡椒粒"
+      ]
+    },
+    "rice-wine": {
+      "name": "rice wine",
+      "other_names": [],
+      "names_zh": [
+        "米酒"
+      ]
+    },
+    "baking-powder": {
+      "name": "baking powder",
+      "other_names": [],
+      "names_zh": [
+        "泡打粉"
+      ]
+    },
+    "cheese-slices": {
+      "name": "cheese slices",
+      "other_names": [],
+      "names_zh": [
+        "芝士片"
+      ]
+    },
+    "dried-longan": {
+      "name": "dried longan",
+      "other_names": [
+        "dried longan fruit"
+      ],
+      "names_zh": [
+        "桂圆"
+      ]
+    },
+    "oats": {
+      "name": "oats",
+      "other_names": [
+        "rolled oats",
+        "oatmeal"
+      ],
+      "names_zh": [
+        "燕麦"
+      ]
+    },
+    "cream": {
+      "name": "cream",
+      "other_names": [],
+      "names_zh": [
+        "奶油"
+      ]
+    },
+    "black-tea": {
+      "name": "black tea",
+      "other_names": [
+        "red tea leaves"
+      ],
+      "names_zh": [
+        "红茶"
+      ]
+    },
+    "mayonnaise": {
+      "name": "mayonnaise",
+      "other_names": [],
+      "names_zh": [
+        "蛋黄酱"
+      ]
+    },
+    "toasted-sesame-seeds": {
+      "name": "toasted sesame seeds",
+      "other_names": [
+        "roasted white sesame seeds"
+      ],
+      "names_zh": [
+        "熟白芝麻"
+      ]
+    },
+    "sichuan-peppercorn-powder": {
+      "name": "Sichuan peppercorn powder",
+      "other_names": [],
+      "names_zh": [
+        "花椒粉"
+      ]
+    },
+    "rice-vinegar": {
+      "name": "rice vinegar",
+      "other_names": [],
+      "names_zh": [
+        "米醋"
+      ]
+    },
+    "strawberry": {
+      "name": "strawberry",
+      "other_names": [
+        "fresh strawberries"
+      ],
+      "names_zh": [
+        "草莓"
+      ]
+    },
+    "lipu-taro": {
+      "name": "Lipu taro",
+      "other_names": [
+        "taro root"
+      ],
+      "names_zh": [
+        "荔浦芋头"
+      ]
+    },
+    "cocoa-powder": {
+      "name": "cocoa powder",
+      "other_names": [],
+      "names_zh": [
+        "可可粉"
+      ]
+    },
+    "rum": {
+      "name": "rum",
+      "other_names": [],
+      "names_zh": [
+        "朗姆酒"
+      ]
+    },
+    "yeast": {
+      "name": "yeast",
+      "other_names": [
+        "active dry yeast"
+      ],
+      "names_zh": [
+        "酵母",
+        "酵母粉"
+      ]
+    },
+    "cream-cheese": {
+      "name": "cream cheese",
+      "other_names": [],
+      "names_zh": [
+        "奶油奶酪"
+      ]
+    },
+    "egg-yolk": {
+      "name": "egg yolk",
+      "other_names": [],
+      "names_zh": [
+        "鸡蛋黄"
+      ]
+    },
+    "cashews": {
+      "name": "cashews",
+      "other_names": [
+        "cashew nuts"
+      ],
+      "names_zh": [
+        "腰果"
+      ]
+    },
+    "raisins": {
+      "name": "raisins",
+      "other_names": [],
+      "names_zh": [
+        "葡萄干"
+      ]
+    },
+    "glutinous-rice-flour": {
+      "name": "glutinous rice flour",
+      "other_names": [
+        "sweet rice flour"
+      ],
+      "names_zh": [
+        "糯米粉"
+      ]
+    },
+    "vanilla-extract": {
+      "name": "vanilla extract",
+      "other_names": [],
+      "names_zh": [
+        "香草精"
+      ]
+    },
+    "cardamom-pods": {
+      "name": "cardamom pods",
+      "other_names": [
+        "green cardamom"
+      ],
+      "names_zh": [
+        "小豆蔻"
+      ]
+    },
+    "cinnamon-stick": {
+      "name": "cinnamon stick",
+      "other_names": [],
+      "names_zh": [
+        "肉桂棒"
+      ]
+    },
+    "soda-water": {
+      "name": "soda water",
+      "other_names": [
+        "carbonated water",
+        "club soda"
+      ],
+      "names_zh": [
+        "苏打水",
+        "苏打气泡水"
+      ]
+    },
+    "lemon-juice": {
+      "name": "lemon juice",
+      "other_names": [],
+      "names_zh": [
+        "柠檬汁",
+        "[可选] 柠檬汁或白醋"
+      ]
+    },
+    "cane-syrup": {
+      "name": "cane syrup",
+      "other_names": [
+        "sugar syrup"
+      ],
+      "names_zh": [
+        "蔗糖糖浆"
+      ]
+    },
+    "fresh-green-leaves": {
+      "name": "fresh green leaves",
+      "other_names": [],
+      "names_zh": [
+        "新鲜绿叶"
+      ]
+    },
+    "duck": {
+      "name": "duck",
+      "other_names": [
+        "duck meat"
+      ],
+      "names_zh": [
+        "鸭肉",
+        "鸭子"
+      ]
+    },
+    "black-cardamom": {
+      "name": "black cardamom",
+      "other_names": [
+        "tsaoko"
+      ],
+      "names_zh": [
+        "草果",
+        "香果"
+      ]
+    },
+    "garlic-slices": {
+      "name": "garlic slices",
+      "other_names": [],
+      "names_zh": [
+        "蒜片"
+      ]
+    },
+    "sand-ginger": {
+      "name": "sand ginger",
+      "other_names": [
+        "kaempferia galanga",
+        "Chinese fingerroot"
+      ],
+      "names_zh": [
+        "山奈",
+        "砂仁"
+      ]
+    },
+    "white-cardamom": {
+      "name": "white cardamom",
+      "other_names": [],
+      "names_zh": [
+        "白蔻"
+      ]
+    },
+    "peanuts": {
+      "name": "peanuts",
+      "other_names": [
+        "peanut"
+      ],
+      "names_zh": [
+        "花生"
+      ]
+    },
+    "chicken-mid-wings": {
+      "name": "chicken mid-joint wings",
+      "other_names": [
+        "chicken middle wings"
+      ],
+      "names_zh": [
+        "鸡翅中",
+        "必备：鸡翅中"
+      ]
+    },
+    "spare-ribs": {
+      "name": "spare ribs",
+      "other_names": [],
+      "names_zh": [
+        "肋排"
+      ]
+    },
+    "pickled-chili-pepper": {
+      "name": "pickled chili pepper",
+      "other_names": [
+        "pickled hot pepper"
+      ],
+      "names_zh": [
+        "泡椒"
+      ]
+    },
+    "cumin-seeds": {
+      "name": "cumin seeds",
+      "other_names": [],
+      "names_zh": [
+        "孜然",
+        "孜然籽",
+        "孜然粒"
+      ]
+    },
+    "stem-lettuce": {
+      "name": "stem lettuce",
+      "other_names": [
+        "celtuce",
+        "asparagus lettuce"
+      ],
+      "names_zh": [
+        "莴笋"
+      ]
+    },
+    "pickled-bird-s-eye-chili": {
+      "name": "pickled bird's eye chili",
+      "other_names": [],
+      "names_zh": [
+        "野山椒"
+      ]
+    },
+    "crushed-sichuan-peppercorn": {
+      "name": "crushed Sichuan peppercorn",
+      "other_names": [],
+      "names_zh": [
+        "花椒碎"
+      ]
+    },
+    "pointed-pepper": {
+      "name": "pointed pepper",
+      "other_names": [
+        "hot green pepper"
+      ],
+      "names_zh": [
+        "尖椒"
+      ]
+    },
+    "pork-tenderloin": {
+      "name": "pork tenderloin",
+      "other_names": [],
+      "names_zh": [
+        "猪里脊",
+        "猪里脊肉",
+        "猪通脊肉"
+      ]
+    },
+    "garlic-scapes": {
+      "name": "garlic scapes",
+      "other_names": [
+        "garlic bolts"
+      ],
+      "names_zh": [
+        "蒜苔",
+        "蒜薹"
+      ]
+    },
+    "spiral-pepper": {
+      "name": "spiral chili pepper",
+      "other_names": [
+        "shuffled pepper"
+      ],
+      "names_zh": [
+        "螺丝椒"
+      ]
+    },
+    "garlic-powder": {
+      "name": "garlic powder",
+      "other_names": [],
+      "names_zh": [
+        "蒜粉"
+      ]
+    },
+    "fermented-red-bean-curd": {
+      "name": "fermented red bean curd",
+      "other_names": [
+        "red fermented tofu"
+      ],
+      "names_zh": [
+        "南乳",
+        "南腐乳",
+        "红豆腐乳",
+        "红腐乳"
+      ]
+    },
+    "hau-zhu-sauce": {
+      "name": "hau zhu sauce",
+      "other_names": [
+        "chu hou paste"
+      ],
+      "names_zh": [
+        "柱侯酱"
+      ]
+    },
+    "chicken-feet": {
+      "name": "chicken feet",
+      "other_names": [],
+      "names_zh": [
+        "鸡爪"
+      ]
+    },
+    "sichuan-peppercorn-oil": {
+      "name": "Sichuan peppercorn oil",
+      "other_names": [],
+      "names_zh": [
+        "花椒油"
+      ]
+    },
+    "baijiu": {
+      "name": "baijiu",
+      "other_names": [
+        "Chinese liquor"
+      ],
+      "names_zh": [
+        "白酒"
+      ]
+    },
+    "bitter-melon": {
+      "name": "bitter melon",
+      "other_names": [
+        "bitter gourd"
+      ],
+      "names_zh": [
+        "苦瓜"
+      ]
+    },
+    "red-chili-pepper": {
+      "name": "red chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "红辣椒"
+      ]
+    },
+    "lamb-chops": {
+      "name": "lamb chops",
+      "other_names": [],
+      "names_zh": [
+        "羊排",
+        "必备：羊排"
+      ]
+    },
+    "sour-bamboo-shoots": {
+      "name": "sour bamboo shoots",
+      "other_names": [],
+      "names_zh": [
+        "酸笋"
+      ]
+    },
+    "tenderloin": {
+      "name": "tenderloin",
+      "other_names": [],
+      "names_zh": [
+        "里脊肉"
+      ]
+    },
+    "pig-trotters": {
+      "name": "pig trotters",
+      "other_names": [
+        "pork feet"
+      ],
+      "names_zh": [
+        "猪蹄"
+      ]
+    },
+    "baking-soda": {
+      "name": "baking soda",
+      "other_names": [
+        "sodium bicarbonate"
+      ],
+      "names_zh": [
+        "小苏打"
+      ]
+    },
+    "induce-lettuce": {
+      "name": "induce lettuce",
+      "other_names": [
+        "Indian lettuce",
+        "stem lettuce leaves"
+      ],
+      "names_zh": [
+        "油麦菜"
+      ]
+    },
+    "ciba-chili": {
+      "name": "ciba chili paste",
+      "other_names": [
+        "pounded dried chili"
+      ],
+      "names_zh": [
+        "糍粑辣椒"
+      ]
+    },
+    "dried-basil": {
+      "name": "dried basil",
+      "other_names": [],
+      "names_zh": [
+        "可选：罗勒碎"
+      ]
+    },
+    "millet": {
+      "name": "millet",
+      "other_names": [],
+      "names_zh": [
+        "小米"
+      ]
+    },
+    "dried-shrimp": {
+      "name": "dried shrimp",
+      "other_names": [
+        "dried small shrimp"
+      ],
+      "names_zh": [
+        "虾皮",
+        "开洋"
+      ]
+    },
+    "goji-berries": {
+      "name": "goji berries",
+      "other_names": [
+        "wolfberries"
+      ],
+      "names_zh": [
+        "枸杞"
+      ]
+    },
+    "american-ginseng": {
+      "name": "American ginseng",
+      "other_names": [],
+      "names_zh": [
+        "西洋参"
+      ]
+    },
+    "dendrobium": {
+      "name": "dendrobium",
+      "other_names": [],
+      "names_zh": [
+        "石斛"
+      ]
+    },
+    "solomons-seal": {
+      "name": "Solomon's seal",
+      "other_names": [
+        "polygonatum odoratum"
+      ],
+      "names_zh": [
+        "玉竹"
+      ]
+    },
+    "dwarf-lily-turf": {
+      "name": "dwarf lilyturf",
+      "other_names": [
+        "ophiopogon"
+      ],
+      "names_zh": [
+        "麦冬"
+      ]
+    },
+    "crushed-peanuts": {
+      "name": "crushed peanuts",
+      "other_names": [],
+      "names_zh": [
+        "花生碎"
+      ]
+    },
+    "ghee": {
+      "name": "ghee",
+      "other_names": [
+        "clarified butter"
+      ],
+      "names_zh": [
+        "酥油",
+        "酥油— 可用黄油替代"
+      ]
+    },
+    "warm-water": {
+      "name": "warm water",
+      "other_names": [],
+      "names_zh": [
+        "温水"
+      ]
+    },
+    "winter-bamboo-shoots": {
+      "name": "winter bamboo shoots",
+      "other_names": [],
+      "names_zh": [
+        "冬笋"
+      ]
+    },
+    "spaghetti": {
+      "name": "spaghetti",
+      "other_names": [
+        "Italian pasta",
+        "pasta"
+      ],
+      "names_zh": [
+        "意大利面"
+      ]
+    },
+    "cold-rice": {
+      "name": "cold rice",
+      "other_names": [],
+      "names_zh": [
+        "冷饭"
+      ]
+    },
+    "green-peas": {
+      "name": "green peas",
+      "other_names": [],
+      "names_zh": [
+        "青豆",
+        "豌豆"
+      ]
+    },
+    "broccoli": {
+      "name": "broccoli",
+      "other_names": [],
+      "names_zh": [
+        "西兰花",
+        "西蓝花"
+      ]
+    },
+    "lao-gan-ma": {
+      "name": "Lao Gan Ma chili crisp",
+      "other_names": [
+        "Lao Gan Ma"
+      ],
+      "names_zh": [
+        "老干妈"
+      ]
+    },
+    "fresh-noodles": {
+      "name": "fresh noodles",
+      "other_names": [],
+      "names_zh": [
+        "鲜面条",
+        "鲜面条扯面"
+      ]
+    },
+    "luncheon-meat": {
+      "name": "luncheon meat",
+      "other_names": [
+        "canned ham"
+      ],
+      "names_zh": [
+        "午餐肉"
+      ]
+    },
+    "cabbage": {
+      "name": "cabbage",
+      "other_names": [],
+      "names_zh": [
+        "包菜"
+      ]
+    },
+    "japanese-tofu": {
+      "name": "Japanese tofu",
+      "other_names": [
+        "silken tofu",
+        "egg tofu"
+      ],
+      "names_zh": [
+        "日本豆腐",
+        "内脂豆腐",
+        "内酯豆腐"
+      ]
+    },
+    "weijixian-soy-sauce": {
+      "name": "premium soy sauce",
+      "other_names": [
+        "Wei Ji Xian"
+      ],
+      "names_zh": [
+        "味极鲜"
+      ]
+    },
+    "mud-crab": {
+      "name": "mud crab",
+      "other_names": [
+        "green crab"
+      ],
+      "names_zh": [
+        "青蟹",
+        "肉蟹"
+      ]
+    },
+    "coconut-cream": {
+      "name": "coconut cream",
+      "other_names": [],
+      "names_zh": [
+        "椰浆"
+      ]
+    },
+    "shredded-eel": {
+      "name": "shredded eel",
+      "other_names": [],
+      "names_zh": [
+        "鳝丝"
+      ]
+    },
+    "crayfish": {
+      "name": "crayfish",
+      "other_names": [
+        "crawfish",
+        "lobster tail"
+      ],
+      "names_zh": [
+        "小龙虾"
+      ]
+    },
+    "bullet-chili-pepper": {
+      "name": "bullet chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "子弹头辣椒"
+      ]
+    },
+    "argentine-red-shrimp": {
+      "name": "Argentine red shrimp",
+      "other_names": [],
+      "names_zh": [
+        "阿根廷红虾"
+      ]
+    },
+    "black-cod": {
+      "name": "black cod",
+      "other_names": [
+        "sablefish"
+      ],
+      "names_zh": [
+        "黑鳕鱼"
+      ]
+    },
+    "basa-fish": {
+      "name": "basa fish",
+      "other_names": [],
+      "names_zh": [
+        "巴沙鱼"
+      ]
+    },
+    "vegetables": {
+      "name": "vegetables",
+      "other_names": [],
+      "names_zh": [
+        "蔬菜"
+      ]
+    },
+    "red-oil-doubanjiang": {
+      "name": "red oil doubanjiang",
+      "other_names": [
+        "spicy chili bean paste"
+      ],
+      "names_zh": [
+        "红油豆瓣酱",
+        "红油豆瓣"
+      ]
+    },
+    "tiger-shrimp": {
+      "name": "tiger shrimp",
+      "other_names": [
+        "black tiger prawn"
+      ],
+      "names_zh": [
+        "黑虎虾 or 明虾"
+      ]
+    },
+    "grass-carp": {
+      "name": "grass carp",
+      "other_names": [],
+      "names_zh": [
+        "草鱼"
+      ]
+    },
+    "dried-chili-pepper-segments": {
+      "name": "dried chili pepper segments",
+      "other_names": [],
+      "names_zh": [
+        "干辣椒段"
+      ]
+    },
+    "lantern-pepper": {
+      "name": "lantern pepper",
+      "other_names": [],
+      "names_zh": [
+        "灯笼椒"
+      ]
+    },
+    "hot-pot-base": {
+      "name": "hot pot base",
+      "other_names": [
+        "hotpot soup base"
+      ],
+      "names_zh": [
+        "火锅底料"
+      ]
+    },
+    "tofu-skin": {
+      "name": "tofu skin sheets",
+      "other_names": [
+        "bean curd sheets",
+        "qian zhang"
+      ],
+      "names_zh": [
+        "千张",
+        "豆皮",
+        "干豆腐"
+      ]
+    },
+    "celery-segments": {
+      "name": "celery segments",
+      "other_names": [],
+      "names_zh": [
+        "芹菜段"
+      ]
+    },
+    "roasted-peanuts": {
+      "name": "roasted peanuts",
+      "other_names": [],
+      "names_zh": [
+        "熟花生米",
+        "熟花生"
+      ]
+    },
+    "oyster": {
+      "name": "oyster",
+      "other_names": [
+        "raw oyster"
+      ],
+      "names_zh": [
+        "生蚝"
+      ]
+    },
+    "sea-bass": {
+      "name": "sea bass",
+      "other_names": [],
+      "names_zh": [
+        "鲈鱼"
+      ]
+    },
+    "live-shrimp": {
+      "name": "live shrimp",
+      "other_names": [],
+      "names_zh": [
+        "活虾"
+      ]
+    },
+    "fish": {
+      "name": "fish",
+      "other_names": [],
+      "names_zh": [
+        "鱼"
+      ]
+    },
+    "beauty-pepper": {
+      "name": "beauty pepper",
+      "other_names": [
+        "long red chili pepper"
+      ],
+      "names_zh": [
+        "美人椒"
+      ]
+    },
+    "fish-head": {
+      "name": "fish head",
+      "other_names": [],
+      "names_zh": [
+        "鱼头一个"
+      ]
+    },
+    "hoisin-sauce": {
+      "name": "hoisin sauce",
+      "other_names": [
+        "seafood sauce"
+      ],
+      "names_zh": [
+        "海鲜酱"
+      ]
+    },
+    "rum-or-beer": {
+      "name": "rum or beer",
+      "other_names": [],
+      "names_zh": [
+        "朗姆酒或啤酒"
+      ]
+    },
+    "mandarin-fish": {
+      "name": "mandarin fish",
+      "other_names": [
+        "Chinese perch",
+        "gui yu"
+      ],
+      "names_zh": [
+        "桂鱼",
+        "鳜鱼"
+      ]
+    },
+    "rehydrated-sea-cucumber": {
+      "name": "rehydrated sea cucumber",
+      "other_names": [],
+      "names_zh": [
+        "泡发好的海参海参"
+      ]
+    },
+    "leek-white-part": {
+      "name": "white part of leek",
+      "other_names": [],
+      "names_zh": [
+        "大葱葱白"
+      ]
+    },
+    "garlic-sauce": {
+      "name": "garlic sauce",
+      "other_names": [],
+      "names_zh": [
+        "蒜蓉酱",
+        "必备：蒜蓉酱"
+      ]
+    },
+    "razor-clam": {
+      "name": "razor clam",
+      "other_names": [],
+      "names_zh": [
+        "蛏子"
+      ]
+    },
+    "crab": {
+      "name": "crab",
+      "other_names": [],
+      "names_zh": [
+        "螃蟹"
+      ]
+    },
+    "guilin-chili-sauce": {
+      "name": "Guilin chili sauce",
+      "other_names": [],
+      "names_zh": [
+        "桂林辣椒酱"
+      ]
+    },
+    "topmouth-culter": {
+      "name": "topmouth culter",
+      "other_names": [],
+      "names_zh": [
+        "翘嘴鱼"
+      ]
+    },
+    "napa-cabbage-heart": {
+      "name": "napa cabbage heart",
+      "other_names": [],
+      "names_zh": [
+        "白菜心"
+      ]
+    },
+    "bian-fish": {
+      "name": "bian fish",
+      "other_names": [
+        "Wuchang bream"
+      ],
+      "names_zh": [
+        "鳊鱼"
+      ]
+    },
+    "fresh-toast": {
+      "name": "fresh toast",
+      "other_names": [],
+      "names_zh": [
+        "新鲜吐司"
+      ]
+    },
+    "jam": {
+      "name": "jam",
+      "other_names": [],
+      "names_zh": [
+        "果酱"
+      ]
+    },
+    "warm-water-or-stock": {
+      "name": "warm water or stock",
+      "other_names": [],
+      "names_zh": [
+        "温水或高汤"
+      ]
+    },
+    "italian-pork-sausage": {
+      "name": "Italian pork sausage",
+      "other_names": [],
+      "names_zh": [
+        "意式猪肉香肠"
+      ]
+    },
+    "spicy-sausage-or-luncheon-meat": {
+      "name": "spicy sausage or diced luncheon meat",
+      "other_names": [],
+      "names_zh": [
+        "辣香肠  或切块的午餐肉"
+      ]
+    },
+    "barilla-napoli-pasta-sauce": {
+      "name": "Barilla Napoli pasta sauce",
+      "other_names": [],
+      "names_zh": [
+        "百味来  拿坡里意面酱"
+      ]
+    },
+    "parmesan-cheese": {
+      "name": "Parmesan cheese",
+      "other_names": [
+        "parmigiano"
+      ],
+      "names_zh": [
+        "帕马森干酪"
+      ]
+    },
+    "fresh-parsley": {
+      "name": "fresh parsley",
+      "other_names": [],
+      "names_zh": [
+        "新鲜欧芹"
+      ]
+    },
+    "bread": {
+      "name": "bread",
+      "other_names": [],
+      "names_zh": [
+        "面包"
+      ]
+    },
+    "fresh-corn": {
+      "name": "fresh corn",
+      "other_names": [
+        "sweet corn"
+      ],
+      "names_zh": [
+        "新鲜玉米"
+      ]
+    },
+    "kombu-soy-sauce": {
+      "name": "kombu soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "昆布酱油"
+      ]
+    },
+    "dumpling": {
+      "name": "dumpling",
+      "other_names": [
+        "jiaozi"
+      ],
+      "names_zh": [
+        "饺子"
+      ]
+    },
+    "spinach": {
+      "name": "spinach",
+      "other_names": [],
+      "names_zh": [
+        "如菠菜",
+        "菠菜"
+      ]
+    },
+    "bread-slices": {
+      "name": "bread slices",
+      "other_names": [],
+      "names_zh": [
+        "面包片"
+      ]
+    },
+    "scallion-pancake-wrapper": {
+      "name": "scallion pancake wrapper",
+      "other_names": [
+        "hand-grabbed pancake wrapper"
+      ],
+      "names_zh": [
+        "手抓饼皮"
+      ]
+    },
+    "cheese": {
+      "name": "cheese",
+      "other_names": [],
+      "names_zh": [
+        "芝士",
+        "奶酪"
+      ]
+    },
+    "fennel": {
+      "name": "fennel",
+      "other_names": [],
+      "names_zh": [
+        "茴香"
+      ]
+    },
+    "frozen-flower-roll": {
+      "name": "frozen flower roll",
+      "other_names": [
+        "frozen steamed twisted roll"
+      ],
+      "names_zh": [
+        "冷冻花卷"
+      ]
+    },
+    "ciba": {
+      "name": "glutinous rice cake",
+      "other_names": [
+        "mochi"
+      ],
+      "names_zh": [
+        "糍粑"
+      ]
+    },
+    "canned-tuna-in-water": {
+      "name": "canned tuna in water",
+      "other_names": [],
+      "names_zh": [
+        "水浸金枪鱼罐头"
+      ]
+    },
+    "square-toast-slices": {
+      "name": "square toast slices",
+      "other_names": [],
+      "names_zh": [
+        "方形吐司片"
+      ]
+    },
+    "pickle-juice": {
+      "name": "pickle juice",
+      "other_names": [
+        "dill pickle brine"
+      ],
+      "names_zh": [
+        "俄式酸黄瓜汁"
+      ]
+    },
+    "ham-slices": {
+      "name": "ham slices",
+      "other_names": [],
+      "names_zh": [
+        "火腿片"
+      ]
+    },
+    "korean-soy-sauce": {
+      "name": "Korean soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "韩式酱油"
+      ]
+    },
+    "mirin": {
+      "name": "mirin",
+      "other_names": [
+        "Japanese cooking wine"
+      ],
+      "names_zh": [
+        "日式味淋",
+        "味淋"
+      ]
+    },
+    "toast": {
+      "name": "toast",
+      "other_names": [],
+      "names_zh": [
+        "吐司"
+      ]
+    },
+    "caokou": {
+      "name": "velvet tangerine peel",
+      "other_names": [
+        "village katsumadoi fruit"
+      ],
+      "names_zh": [
+        "草寇"
+      ]
+    },
+    "spicy-seasoning": {
+      "name": "spicy seasoning",
+      "other_names": [],
+      "names_zh": [
+        "麻辣鲜"
+      ]
+    },
+    "finely-ground-white-sugar": {
+      "name": "finely ground white sugar",
+      "other_names": [],
+      "names_zh": [
+        "绵白糖：可以不加水"
+      ]
+    },
+    "coconut-milk": {
+      "name": "coconut milk",
+      "other_names": [
+        "canned coconut milk"
+      ],
+      "names_zh": [
+        "250ml 椰树牌椰汁"
+      ]
+    },
+    "espresso": {
+      "name": "espresso",
+      "other_names": [
+        "brewed espresso"
+      ],
+      "names_zh": [
+        "35ml espresso 意式浓缩"
+      ]
+    },
+    "coconut-water": {
+      "name": "coconut water",
+      "other_names": [],
+      "names_zh": [
+        "50ml 椰子水"
+      ]
+    },
+    "gelatin": {
+      "name": "gelatin",
+      "other_names": [
+        "unflavored gelatin"
+      ],
+      "names_zh": [
+        "10g 吉利丁"
+      ]
+    },
+    "oreo-cookie": {
+      "name": "Oreo cookie",
+      "other_names": [],
+      "names_zh": [
+        "原味奥利奥"
+      ]
+    },
+    "mascarpone-cheese": {
+      "name": "mascarpone cheese",
+      "other_names": [],
+      "names_zh": [
+        "马斯卡彭芝士"
+      ]
+    },
+    "ladyfinger": {
+      "name": "ladyfinger",
+      "other_names": [
+        "savoiardi"
+      ],
+      "names_zh": [
+        "手指饼干"
+      ]
+    },
+    "cooled-espresso": {
+      "name": "cooled espresso",
+      "other_names": [],
+      "names_zh": [
+        "放凉浓缩咖啡"
+      ]
+    },
+    "bread-flour": {
+      "name": "bread flour",
+      "other_names": [],
+      "names_zh": [
+        "高筋面粉"
+      ]
+    },
+    "breadcrumbs": {
+      "name": "breadcrumbs",
+      "other_names": [],
+      "names_zh": [
+        "面包糠"
+      ]
+    },
+    "chocolate": {
+      "name": "chocolate",
+      "other_names": [],
+      "names_zh": [
+        "巧克力"
+      ]
+    },
+    "tart-shell": {
+      "name": "tart shell",
+      "other_names": [
+        "tart crust"
+      ],
+      "names_zh": [
+        "蛋挞皮 品牌不限"
+      ]
+    },
+    "hard-boiled-egg-yolk": {
+      "name": "hard-boiled egg yolk",
+      "other_names": [],
+      "names_zh": [
+        "熟蛋黄"
+      ]
+    },
+    "red-grapefruit": {
+      "name": "red grapefruit pulp",
+      "other_names": [],
+      "names_zh": [
+        "红柚果肉"
+      ]
+    },
+    "almond": {
+      "name": "almond",
+      "other_names": [],
+      "names_zh": [
+        "杏仁"
+      ]
+    },
+    "purple-sweet-potato-powder": {
+      "name": "purple sweet potato powder",
+      "other_names": [],
+      "names_zh": [
+        "紫薯粉"
+      ]
+    },
+    "sweetened-condensed-milk": {
+      "name": "sweetened condensed milk",
+      "other_names": [],
+      "names_zh": [
+        "加糖炼乳"
+      ]
+    },
+    "gelatin-sheet": {
+      "name": "gelatin sheet",
+      "other_names": [
+        "sheet gelatin"
+      ],
+      "names_zh": [
+        "吉利丁片"
+      ]
+    },
+    "nougat": {
+      "name": "nougat",
+      "other_names": [],
+      "names_zh": [
+        "雪花酥"
+      ]
+    },
+    "marshmallow": {
+      "name": "marshmallow",
+      "other_names": [],
+      "names_zh": [
+        "棉花糖"
+      ]
+    },
+    "nonfat-dry-milk-powder": {
+      "name": "whole milk powder",
+      "other_names": [
+        "powdered milk"
+      ],
+      "names_zh": [
+        "全脂奶粉",
+        "全脂奶粉或淡奶"
+      ]
+    },
+    "mixed-nuts": {
+      "name": "mixed nuts",
+      "other_names": [],
+      "names_zh": [
+        "混合坚果"
+      ]
+    },
+    "biscuit": {
+      "name": "biscuit",
+      "other_names": [
+        "cookie"
+      ],
+      "names_zh": [
+        "饼干"
+      ]
+    },
+    "erythritol": {
+      "name": "erythritol",
+      "other_names": [],
+      "names_zh": [
+        "赤藓糖醇"
+      ]
+    },
+    "konjac-powder": {
+      "name": "konjac powder",
+      "other_names": [],
+      "names_zh": [
+        "魔芋粉"
+      ]
+    },
+    "cream-of-tartar": {
+      "name": "cream of tartar",
+      "other_names": [],
+      "names_zh": [
+        "塔塔粉"
+      ]
+    },
+    "guilinggao-powder": {
+      "name": "herbal jelly powder",
+      "other_names": [
+        "turtle jelly powder"
+      ],
+      "names_zh": [
+        "龟苓膏粉"
+      ]
+    },
+    "kaahlua": {
+      "name": "coffee liqueur",
+      "other_names": [
+        "Kahlua"
+      ],
+      "names_zh": [
+        "甘露咖啡酒"
+      ]
+    },
+    "irish-cream": {
+      "name": "Irish cream liqueur",
+      "other_names": [
+        "Baileys"
+      ],
+      "names_zh": [
+        "爱尔兰百利甜酒"
+      ]
+    },
+    "vodka": {
+      "name": "vodka",
+      "other_names": [],
+      "names_zh": [
+        "蓝天原味伏特加",
+        "伏特加"
+      ]
+    },
+    "crushed-ice": {
+      "name": "crushed ice",
+      "other_names": [],
+      "names_zh": [
+        "打碎的冰块"
+      ]
+    },
+    "chilled-soda-water": {
+      "name": "chilled soda water",
+      "other_names": [],
+      "names_zh": [
+        "冰镇苏打水"
+      ]
+    },
+    "ice-jelly-seeds": {
+      "name": "ice jelly seeds",
+      "other_names": [
+        "bingfen seeds"
+      ],
+      "names_zh": [
+        "冰粉籽"
+      ]
+    },
+    "cooled-boiled-water": {
+      "name": "cooled boiled water",
+      "other_names": [],
+      "names_zh": [
+        "凉白开",
+        "凉白开水"
+      ]
+    },
+    "mint-juice": {
+      "name": "mint juice",
+      "other_names": [],
+      "names_zh": [
+        "薄荷汁"
+      ]
+    },
+    "mint-powder": {
+      "name": "mint powder",
+      "other_names": [],
+      "names_zh": [
+        "薄荷粉"
+      ]
+    },
+    "bourbon-whiskey": {
+      "name": "bourbon whiskey",
+      "other_names": [
+        "bourbon"
+      ],
+      "names_zh": [
+        "波旁威士忌"
+      ]
+    },
+    "kiwi": {
+      "name": "kiwi",
+      "other_names": [
+        "kiwifruit"
+      ],
+      "names_zh": [
+        "奇异果"
+      ]
+    },
+    "apple": {
+      "name": "apple",
+      "other_names": [],
+      "names_zh": [
+        "苹果"
+      ]
+    },
+    "spinach-leaves": {
+      "name": "spinach leaves",
+      "other_names": [],
+      "names_zh": [
+        "菠菜叶"
+      ]
+    },
+    "black-tea-bag": {
+      "name": "black tea bag",
+      "other_names": [],
+      "names_zh": [
+        "袋泡红茶",
+        "红茶包"
+      ]
+    },
+    "fruit-honey": {
+      "name": "fruit honey",
+      "other_names": [],
+      "names_zh": [
+        "果蜜"
+      ]
+    },
+    "tea-powder": {
+      "name": "tea powder",
+      "other_names": [],
+      "names_zh": [
+        "茶粉"
+      ]
+    },
+    "condensed-milk": {
+      "name": "condensed milk",
+      "other_names": [],
+      "names_zh": [
+        "炼乳"
+      ]
+    },
+    "grenadine-syrup": {
+      "name": "grenadine syrup",
+      "other_names": [],
+      "names_zh": [
+        "红石榴糖浆"
+      ]
+    },
+    "nfc-orange-juice": {
+      "name": "NFC orange juice",
+      "other_names": [
+        "not-from-concentrate orange juice"
+      ],
+      "names_zh": [
+        "NFC 橙汁"
+      ]
+    },
+    "white-rum": {
+      "name": "white rum",
+      "other_names": [],
+      "names_zh": [
+        "白朗姆",
+        "白朗姆酒"
+      ]
+    },
+    "blue-curacao": {
+      "name": "blue curacao",
+      "other_names": [
+        "blue orange liqueur"
+      ],
+      "names_zh": [
+        "蓝橙力娇酒"
+      ]
+    },
+    "ripe-avocado": {
+      "name": "ripe avocado",
+      "other_names": [],
+      "names_zh": [
+        "熟透的牛油果"
+      ]
+    },
+    "passion-fruit": {
+      "name": "passion fruit",
+      "other_names": [],
+      "names_zh": [
+        "百香果"
+      ]
+    },
+    "orange": {
+      "name": "orange",
+      "other_names": [],
+      "names_zh": [
+        "橙子"
+      ]
+    },
+    "jasmine-green-tea-leaves": {
+      "name": "jasmine green tea leaves",
+      "other_names": [],
+      "names_zh": [
+        "茉莉绿茶茶叶"
+      ]
+    },
+    "bottled-coconut-juice": {
+      "name": "bottled coconut juice",
+      "other_names": [],
+      "names_zh": [
+        "瓶装椰汁"
+      ]
+    },
+    "coffee-sugar": {
+      "name": "coffee sugar",
+      "other_names": [],
+      "names_zh": [
+        "咖啡调糖"
+      ]
+    },
+    "papar-citrus": {
+      "name": "papar citrus",
+      "other_names": [
+        "dekopon mandarin"
+      ],
+      "names_zh": [
+        "耙耙柑"
+      ]
+    },
+    "jasmine-green-tea": {
+      "name": "jasmine green tea",
+      "other_names": [],
+      "names_zh": [
+        "茉莉绿茶"
+      ]
+    },
+    "coffee-liquid": {
+      "name": "coffee liquid",
+      "other_names": [
+        "liquid coffee concentrate"
+      ],
+      "names_zh": [
+        "咖啡液"
+      ]
+    },
+    "pineapple-juice": {
+      "name": "pineapple juice",
+      "other_names": [],
+      "names_zh": [
+        "菠萝汁"
+      ]
+    },
+    "sweet-fermentation-starter": {
+      "name": "sweet fermentation starter",
+      "other_names": [
+        "jiuqu",
+        "sweet wine yeast"
+      ],
+      "names_zh": [
+        "安琪甜酒曲一包"
+      ]
+    },
+    "smoked-red-dates": {
+      "name": "smoked red dates",
+      "other_names": [],
+      "names_zh": [
+        "乌枣"
+      ]
+    },
+    "smoked-plum": {
+      "name": "smoked plum",
+      "other_names": [
+        "dark plum"
+      ],
+      "names_zh": [
+        "乌梅"
+      ]
+    },
+    "dried-hawthorn-slices": {
+      "name": "dried hawthorn slices",
+      "other_names": [],
+      "names_zh": [
+        "山楂片"
+      ]
+    },
+    "yellow-rock-sugar": {
+      "name": "yellow rock sugar",
+      "other_names": [],
+      "names_zh": [
+        "黄冰糖"
+      ]
+    },
+    "licorice-root": {
+      "name": "licorice root",
+      "other_names": [],
+      "names_zh": [
+        "甘草"
+      ]
+    },
+    "red-cardamom": {
+      "name": "red cardamom",
+      "other_names": [],
+      "names_zh": [
+        "红豆蔻"
+      ]
+    },
+    "dried-osmanthus": {
+      "name": "dried osmanthus flowers",
+      "other_names": [],
+      "names_zh": [
+        "干桂花"
+      ]
+    },
+    "sour-plum-drink-crystals": {
+      "name": "sour plum drink crystals",
+      "other_names": [],
+      "names_zh": [
+        "酸梅晶固体饮料"
+      ]
+    },
+    "sugar-cube": {
+      "name": "sugar cube",
+      "other_names": [
+        "cubed sugar"
+      ],
+      "names_zh": [
+        "方糖"
+      ]
+    },
+    "beijing-erguotou": {
+      "name": "Beijing Erguotou liquor",
+      "other_names": [
+        "Erguotou"
+      ],
+      "names_zh": [
+        "北京二锅头酒"
+      ]
+    },
+    "tonic-water": {
+      "name": "tonic water",
+      "other_names": [],
+      "names_zh": [
+        "汤力水气泡水"
+      ]
+    },
+    "tequila": {
+      "name": "tequila",
+      "other_names": [],
+      "names_zh": [
+        "龙舌兰酒"
+      ]
+    },
+    "orange-flavored-liqueur": {
+      "name": "orange-flavored liqueur",
+      "other_names": [
+        "triple sec",
+        "Cointreau"
+      ],
+      "names_zh": [
+        "橙味甜酒"
+      ]
+    },
+    "maple-syrup": {
+      "name": "maple syrup",
+      "other_names": [],
+      "names_zh": [
+        "枫糖浆"
+      ]
+    },
+    "scallion-ginger-mince": {
+      "name": "minced scallion and ginger",
+      "other_names": [],
+      "names_zh": [
+        "葱姜末"
+      ]
+    },
+    "rabbit-meat": {
+      "name": "rabbit meat",
+      "other_names": [],
+      "names_zh": [
+        "兔肉"
+      ]
+    },
+    "chicken-breast": {
+      "name": "chicken breast",
+      "other_names": [],
+      "names_zh": [
+        "鸡胸肉"
+      ]
+    },
+    "spice-bag": {
+      "name": "spice bag",
+      "other_names": [
+        "braise spice packet"
+      ],
+      "names_zh": [
+        "卤料包"
+      ]
+    },
+    "beef-shank": {
+      "name": "beef shank",
+      "other_names": [],
+      "names_zh": [
+        "牛腱子",
+        "牛腱子肉"
+      ]
+    },
+    "half-chicken": {
+      "name": "half chicken",
+      "other_names": [],
+      "names_zh": [
+        "半只鸡"
+      ]
+    },
+    "shallot": {
+      "name": "shallot",
+      "other_names": [],
+      "names_zh": [
+        "红葱头"
+      ]
+    },
+    "pork-shoulder": {
+      "name": "pork shoulder",
+      "other_names": [
+        "pork butt"
+      ],
+      "names_zh": [
+        "梅头猪肉",
+        "前腿肉"
+      ]
+    },
+    "canned-pineapple-rings": {
+      "name": "canned pineapple rings",
+      "other_names": [],
+      "names_zh": [
+        "罐头菠萝片"
+      ]
+    },
+    "bracken-fern": {
+      "name": "bracken fern",
+      "other_names": [],
+      "names_zh": [
+        "商芝"
+      ]
+    },
+    "egg-crepe": {
+      "name": "egg crepe",
+      "other_names": [
+        "thin egg sheet"
+      ],
+      "names_zh": [
+        "摊鸡蛋皮"
+      ]
+    },
+    "chicken-broth": {
+      "name": "chicken broth",
+      "other_names": [
+        "chicken stock"
+      ],
+      "names_zh": [
+        "鸡汤"
+      ]
+    },
+    "macaroni": {
+      "name": "macaroni",
+      "other_names": [
+        "elbow pasta"
+      ],
+      "names_zh": [
+        "通心粉"
+      ]
+    },
+    "chicken": {
+      "name": "chicken",
+      "other_names": [],
+      "names_zh": [
+        "鸡",
+        "鸡肉"
+      ]
+    },
+    "beauty-chili-pepper": {
+      "name": "beauty chili pepper",
+      "other_names": [
+        "face chili"
+      ],
+      "names_zh": [
+        "美人辣"
+      ]
+    },
+    "salt-baked-chicken-powder": {
+      "name": "salt-baked chicken seasoning powder",
+      "other_names": [],
+      "names_zh": [
+        "盐焗鸡粉"
+      ]
+    },
+    "whole-chicken-drumstick": {
+      "name": "whole chicken drumstick",
+      "other_names": [],
+      "names_zh": [
+        "手枪腿"
+      ]
+    },
+    "raw-peanuts": {
+      "name": "raw peanuts",
+      "other_names": [],
+      "names_zh": [
+        "生花生"
+      ]
+    },
+    "facing-heaven-chili": {
+      "name": "facing heaven chili",
+      "other_names": [
+        "cluster chili"
+      ],
+      "names_zh": [
+        "朝天椒"
+      ]
+    },
+    "raw-chicken-liver": {
+      "name": "raw chicken liver",
+      "other_names": [],
+      "names_zh": [
+        "生鸡肝"
+      ]
+    },
+    "beef-tenderloin": {
+      "name": "beef tenderloin",
+      "other_names": [],
+      "names_zh": [
+        "牛里脊"
+      ]
+    },
+    "skinless-pork": {
+      "name": "skinless pork",
+      "other_names": [],
+      "names_zh": [
+        "去皮猪肉"
+      ]
+    },
+    "sweet-potato-starch": {
+      "name": "sweet potato starch",
+      "other_names": [],
+      "names_zh": [
+        "红薯淀粉",
+        "地瓜粉"
+      ]
+    },
+    "bullfrog": {
+      "name": "bullfrog",
+      "other_names": [],
+      "names_zh": [
+        "牛蛙肉"
+      ]
+    },
+    "pickled-ginger": {
+      "name": "pickled ginger",
+      "other_names": [],
+      "names_zh": [
+        "泡姜"
+      ]
+    },
+    "mixed-chili-peppers": {
+      "name": "mixed chili peppers",
+      "other_names": [],
+      "names_zh": [
+        "青红辣椒"
+      ]
+    },
+    "masala-powder": {
+      "name": "masala powder",
+      "other_names": [],
+      "names_zh": [
+        "Masala 粉"
+      ]
+    },
+    "ground-ginger": {
+      "name": "ground ginger",
+      "other_names": [],
+      "names_zh": [
+        "姜粉"
+      ]
+    },
+    "pork-front-knuckle": {
+      "name": "pork front knuckle",
+      "other_names": [],
+      "names_zh": [
+        "爪猪前肘"
+      ]
+    },
+    "red-soy-sauce": {
+      "name": "red soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "红酱油"
+      ]
+    },
+    "white-soy-sauce": {
+      "name": "white soy sauce",
+      "other_names": [],
+      "names_zh": [
+        "白酱油"
+      ]
+    },
+    "parsley": {
+      "name": "parsley",
+      "other_names": [],
+      "names_zh": [
+        "欧芹",
+        "香芹"
+      ]
+    },
+    "blood-sausage": {
+      "name": "blood sausage",
+      "other_names": [],
+      "names_zh": [
+        "血肠"
+      ]
+    },
+    "pickled-mustard-greens": {
+      "name": "pickled mustard greens",
+      "other_names": [
+        "suan cai"
+      ],
+      "names_zh": [
+        "酸菜"
+      ]
+    },
+    "scallion-knot": {
+      "name": "scallion knot",
+      "other_names": [],
+      "names_zh": [
+        "葱结"
+      ]
+    },
+    "lamb-brisket": {
+      "name": "lamb brisket",
+      "other_names": [],
+      "names_zh": [
+        "羊腩"
+      ]
+    },
+    "dried-tofu-skin": {
+      "name": "dried tofu skin",
+      "other_names": [
+        "yuba"
+      ],
+      "names_zh": [
+        "腐竹"
+      ]
+    },
+    "fermented-tofu": {
+      "name": "fermented tofu",
+      "other_names": [],
+      "names_zh": [
+        "腐乳"
+      ]
+    },
+    "hua-tiao-wine": {
+      "name": "Hua Tiao wine",
+      "other_names": [
+        "Chinese rice wine"
+      ],
+      "names_zh": [
+        "花雕酒",
+        "黄酒"
+      ]
+    },
+    "river-snail": {
+      "name": "river snail",
+      "other_names": [],
+      "names_zh": [
+        "田螺",
+        "大田螺"
+      ]
+    },
+    "squash-blossom": {
+      "name": "squash blossom",
+      "other_names": [
+        "pumpkin flower"
+      ],
+      "names_zh": [
+        "南瓜花"
+      ]
+    },
+    "pomelo": {
+      "name": "pomelo",
+      "other_names": [],
+      "names_zh": [
+        "柚子"
+      ]
+    },
+    "bamboo-shoots": {
+      "name": "bamboo shoots",
+      "other_names": [],
+      "names_zh": [
+        "笋"
+      ]
+    },
+    "taro": {
+      "name": "taro",
+      "other_names": [],
+      "names_zh": [
+        "香芋"
+      ]
+    },
+    "fragrant-mushroom": {
+      "name": "fragrant mushroom",
+      "other_names": [],
+      "names_zh": [
+        "香菌"
+      ]
+    },
+    "shrimp-paste-filling": {
+      "name": "shrimp paste filling",
+      "other_names": [],
+      "names_zh": [
+        "虾滑馅"
+      ]
+    },
+    "fish-paste-filling": {
+      "name": "fish paste filling",
+      "other_names": [],
+      "names_zh": [
+        "鱼肉馅"
+      ]
+    },
+    "mixed-filling": {
+      "name": "mixed filling",
+      "other_names": [],
+      "names_zh": [
+        "混合馅"
+      ]
+    },
+    "preserved-mustard-greens": {
+      "name": "preserved mustard greens",
+      "other_names": [],
+      "names_zh": [
+        "梅菜"
+      ]
+    },
+    "pork-chop": {
+      "name": "pork chop",
+      "other_names": [],
+      "names_zh": [
+        "大排"
+      ]
+    },
+    "five-spice-salt": {
+      "name": "Sichuan pepper salt",
+      "other_names": [
+        "pepper-salt powder"
+      ],
+      "names_zh": [
+        "椒盐粉",
+        "椒盐"
+      ]
+    },
+    "scallion-ginger-water": {
+      "name": "scallion-ginger water",
+      "other_names": [],
+      "names_zh": [
+        "葱姜水"
+      ]
+    },
+    "custard-powder": {
+      "name": "custard powder",
+      "other_names": [],
+      "names_zh": [
+        "吉士粉"
+      ]
+    },
+    "egg-white": {
+      "name": "egg white",
+      "other_names": [],
+      "names_zh": [
+        "鸡蛋清",
+        "蛋清",
+        "一个鸡蛋的鸡蛋清"
+      ]
+    },
+    "organ": {
+      "name": "organ (chicken or duck offal)",
+      "other_names": [],
+      "names_zh": [
+        "凤尾"
+      ]
+    },
+    "pickled-red-chili-pepper": {
+      "name": "pickled red chili pepper",
+      "other_names": [],
+      "names_zh": [
+        "红泡椒"
+      ]
+    },
+    "pork-slices": {
+      "name": "pork slices",
+      "other_names": [],
+      "names_zh": [
+        "猪肉片"
+      ]
+    },
+    "thin-pancake": {
+      "name": "thin pancake",
+      "other_names": [],
+      "names_zh": [
+        "小薄饼"
+      ]
+    },
+    "sesame-salt": {
+      "name": "sesame salt",
+      "other_names": [],
+      "names_zh": [
+        "芝麻盐"
+      ]
+    },
+    "dried-bird-s-eye-chili": {
+      "name": "dried bird's eye chili",
+      "other_names": [],
+      "names_zh": [
+        "干小米椒🌶"
+      ]
+    },
+    "rice-flour": {
+      "name": "rice flour",
+      "other_names": [],
+      "names_zh": [
+        "粘米粉"
+      ]
+    },
+    "steamed-meat-breading": {
+      "name": "steamed meat breading mix",
+      "other_names": [],
+      "names_zh": [
+        "蒸肉粉"
+      ]
+    },
+    "fine-chili-powder": {
+      "name": "fine chili powder",
+      "other_names": [],
+      "names_zh": [
+        "细辣椒粉"
+      ]
+    },
+    "ground-beef": {
+      "name": "ground beef",
+      "other_names": [],
+      "names_zh": [
+        "牛肉末",
+        "碎牛肉"
+      ]
+    },
+    "bbq-seasoning": {
+      "name": "BBQ seasoning",
+      "other_names": [],
+      "names_zh": [
+        "烧烤撒料"
+      ]
+    },
+    "steak": {
+      "name": "steak",
+      "other_names": [],
+      "names_zh": [
+        "牛排"
+      ]
+    },
+    "spice": {
+      "name": "spice",
+      "other_names": [],
+      "names_zh": [
+        "香料"
+      ]
+    },
+    "premade-steak-sauce": {
+      "name": "premade steak sauce",
+      "other_names": [],
+      "names_zh": [
+        "预制牛排酱汁"
+      ]
+    },
+    "pork-skin": {
+      "name": "pork skin",
+      "other_names": [],
+      "names_zh": [
+        "猪皮"
+      ]
+    },
+    "northeast-chinese-sauerkraut": {
+      "name": "Northeast Chinese sauerkraut",
+      "other_names": [
+        "Chinese pickled cabbage"
+      ],
+      "names_zh": [
+        "东北酸菜"
+      ]
+    },
+    "whole-chicken-wings": {
+      "name": "whole chicken wings",
+      "other_names": [],
+      "names_zh": [
+        "鸡全翅"
+      ]
+    },
+    "paprika": {
+      "name": "paprika",
+      "other_names": [],
+      "names_zh": [
+        "甜椒粉"
+      ]
+    },
+    "fresh-mint-leaves": {
+      "name": "fresh mint leaves",
+      "other_names": [],
+      "names_zh": [
+        "新鲜薄荷叶"
+      ]
+    },
+    "perilla-leaf": {
+      "name": "perilla leaf",
+      "other_names": [
+        "shiso leaf"
+      ],
+      "names_zh": [
+        "紫苏叶"
+      ]
+    },
+    "guilin-sanhua-rice-wine": {
+      "name": "Guilin Sanhua rice wine",
+      "other_names": [],
+      "names_zh": [
+        "桂林三花酒"
+      ]
+    },
+    "napa-cabbage": {
+      "name": "napa cabbage",
+      "other_names": [
+        "Chinese cabbage"
+      ],
+      "names_zh": [
+        "白菜",
+        "大白菜"
+      ]
+    },
+    "potato-glass-noodles": {
+      "name": "potato glass noodles",
+      "other_names": [
+        "potato starch vermicelli"
+      ],
+      "names_zh": [
+        "土豆干粉条"
+      ]
+    },
+    "steamed-meat-rice-flour": {
+      "name": "steamed meat rice flour",
+      "other_names": [],
+      "names_zh": [
+        "蒸肉米粉"
+      ]
+    },
+    "fresh-chicken-wings": {
+      "name": "fresh chicken wings",
+      "other_names": [],
+      "names_zh": [
+        "新鲜鸡翅"
+      ]
+    },
+    "lamb-loin-chops": {
+      "name": "bone-in lamb loin chops",
+      "other_names": [],
+      "names_zh": [
+        "带皮羊排肉"
+      ]
+    },
+    "dong-quai-root": {
+      "name": "Dong Quai root",
+      "other_names": [
+        "Angelica sinensis"
+      ],
+      "names_zh": [
+        "当归"
+      ]
+    },
+    "white-kidney-beans": {
+      "name": "white kidney beans",
+      "other_names": [],
+      "names_zh": [
+        "白芸豆"
+      ]
+    },
+    "wasabi": {
+      "name": "wasabi",
+      "other_names": [],
+      "names_zh": [
+        "青芥末"
+      ]
+    },
+    "water-bamboo-shoots": {
+      "name": "water bamboo shoots",
+      "other_names": [
+        "wild rice stems",
+        "Jiaobai"
+      ],
+      "names_zh": [
+        "茭白"
+      ]
+    },
+    "pineapple": {
+      "name": "pineapple",
+      "other_names": [],
+      "names_zh": [
+        "凤梨"
+      ]
+    },
+    "snow-peas": {
+      "name": "snow peas",
+      "other_names": [
+        "Dutch beans"
+      ],
+      "names_zh": [
+        "荷兰豆"
+      ]
+    },
+    "pork-picnic-shank": {
+      "name": "pork picnic shank",
+      "other_names": [
+        "pork front shank"
+      ],
+      "names_zh": [
+        "猪前肘"
+      ]
+    },
+    "nutmeg": {
+      "name": "nutmeg",
+      "other_names": [],
+      "names_zh": [
+        "豆蔻"
+      ]
+    },
+    "sweet-potato-glass-noodles": {
+      "name": "sweet potato glass noodles",
+      "other_names": [],
+      "names_zh": [
+        "红薯粉丝"
+      ]
+    },
+    "young-duck": {
+      "name": "young duck",
+      "other_names": [],
+      "names_zh": [
+        "鲜仔鸭肉"
+      ]
+    },
+    "fresh-duck-blood": {
+      "name": "fresh duck blood",
+      "other_names": [],
+      "names_zh": [
+        "鲜鸭血"
+      ]
+    },
+    "garlic-cloves": {
+      "name": "garlic cloves",
+      "other_names": [],
+      "names_zh": [
+        "蒜仔"
+      ]
+    },
+    "canned-dace-fish": {
+      "name": "canned dace fish",
+      "other_names": [
+        "canned fermented dace"
+      ],
+      "names_zh": [
+        "甘竹牌鲮鱼罐头"
+      ]
+    },
+    "white-eel": {
+      "name": "white eel",
+      "other_names": [],
+      "names_zh": [
+        "白鱔"
+      ]
+    },
+    "free-range-chicken": {
+      "name": "free-range chicken",
+      "other_names": [],
+      "names_zh": [
+        "农村玉米鸡"
+      ]
+    },
+    "fermented-rice-wine-lees": {
+      "name": "fermented rice wine lees",
+      "other_names": [
+        "jiuniang",
+        "sweet fermented rice"
+      ],
+      "names_zh": [
+        "酒糟"
+      ]
+    },
+    "fish-sauce": {
+      "name": "fish sauce",
+      "other_names": [],
+      "names_zh": [
+        "鱼露"
+      ]
+    },
+    "dried-tofu": {
+      "name": "dried tofu",
+      "other_names": [
+        "smoked dried tofu"
+      ],
+      "names_zh": [
+        "香干",
+        "豆干"
+      ]
+    },
+    "dried-shiitake-mushroom": {
+      "name": "dried shiitake mushroom",
+      "other_names": [],
+      "names_zh": [
+        "干香菇"
+      ]
+    },
+    "starch-slurry": {
+      "name": "starch slurry",
+      "other_names": [],
+      "names_zh": [
+        "水淀粉"
+      ]
+    },
+    "salted-duck-egg": {
+      "name": "salted duck egg",
+      "other_names": [],
+      "names_zh": [
+        "咸鸭蛋"
+      ]
+    },
+    "spicy-chili-sauce": {
+      "name": "spicy chili sauce",
+      "other_names": [],
+      "names_zh": [
+        "香辣酱"
+      ]
+    },
+    "boneless-meat": {
+      "name": "boneless meat",
+      "other_names": [],
+      "names_zh": [
+        "无骨肉"
+      ]
+    },
+    "instant-noodles": {
+      "name": "instant noodles",
+      "other_names": [],
+      "names_zh": [
+        "北京麻辣方便面",
+        "方便面",
+        "泡面",
+        "风干快熟面",
+        "任何牌子的快熟面"
+      ]
+    },
+    "dried-fenugreek-leaves": {
+      "name": "dried fenugreek leaves",
+      "other_names": [
+        "kasuri methi"
+      ],
+      "names_zh": [
+        "干葫芦巴叶— 可选但强烈推荐"
+      ]
+    },
+    "liang-pi": {
+      "name": "liang pi",
+      "other_names": [
+        "cold skin noodles",
+        "steamed cold noodle sheets"
+      ],
+      "names_zh": [
+        "凉皮"
+      ]
+    },
+    "wheat-gluten": {
+      "name": "wheat gluten",
+      "other_names": [
+        "seitan",
+        "mian jin"
+      ],
+      "names_zh": [
+        "面筋"
+      ]
+    },
+    "precooked-pasta": {
+      "name": "precooked pasta",
+      "other_names": [],
+      "names_zh": [
+        "1 袋 半成品意大利面"
+      ]
+    },
+    "egg-tart-custard": {
+      "name": "egg tart custard",
+      "other_names": [],
+      "names_zh": [
+        "网购蛋挞液"
+      ]
+    },
+    "egg-tart-shell": {
+      "name": "egg tart shell",
+      "other_names": [],
+      "names_zh": [
+        "蛋挞皮"
+      ]
+    },
+    "frozen-french-fries": {
+      "name": "frozen french fries",
+      "other_names": [],
+      "names_zh": [
+        "1 袋半成品薯条"
+      ]
+    },
+    "beef-tallow": {
+      "name": "beef tallow",
+      "other_names": [],
+      "names_zh": [
+        "牛油"
+      ]
+    },
+    "fermented-chili-beans": {
+      "name": "fermented chili beans",
+      "other_names": [],
+      "names_zh": [
+        "豆瓣"
+      ]
+    },
+    "fermented-soybeans": {
+      "name": "fermented soybeans",
+      "other_names": [],
+      "names_zh": [
+        "豆母子"
+      ]
+    },
+    "malt-powder": {
+      "name": "malt powder",
+      "other_names": [],
+      "names_zh": [
+        "麦芽粉"
+      ]
+    },
+    "cinnamon": {
+      "name": "cinnamon",
+      "other_names": [],
+      "names_zh": [
+        "肉桂"
+      ]
+    },
+    "long-pepper": {
+      "name": "long pepper",
+      "other_names": [
+        "bi ba",
+        "tail pepper"
+      ],
+      "names_zh": [
+        "荜拨"
+      ]
+    },
+    "vanilla": {
+      "name": "vanilla",
+      "other_names": [],
+      "names_zh": [
+        "香草"
+      ]
+    },
+    "hawthorn": {
+      "name": "hawthorn",
+      "other_names": [
+        "hawthorn berry"
+      ],
+      "names_zh": [
+        "山楂"
+      ]
+    },
+    "lemongrass": {
+      "name": "lemongrass",
+      "other_names": [],
+      "names_zh": [
+        "香茅"
+      ]
+    },
+    "black-pepper-steak-seasoning": {
+      "name": "black pepper steak seasoning",
+      "other_names": [],
+      "names_zh": [
+        "必备：黑椒混合牛排调味料"
+      ]
+    },
+    "barbecue-seasoning": {
+      "name": "barbecue seasoning",
+      "other_names": [],
+      "names_zh": [
+        "可选：烧烤料"
+      ]
+    },
+    "yunnan-dipping-spice": {
+      "name": "Yunnan dipping spice",
+      "other_names": [],
+      "names_zh": [
+        "可选：云南单山蘸水"
+      ]
+    },
+    "frozen-dumplings": {
+      "name": "frozen dumplings",
+      "other_names": [],
+      "names_zh": [
+        "未过期的一袋速冻水饺"
+      ]
+    },
+    "frozen-tangyuan": {
+      "name": "frozen tangyuan",
+      "other_names": [
+        "frozen glutinous rice balls"
+      ],
+      "names_zh": [
+        "速冻汤圆"
+      ]
+    },
+    "frozen-wontons": {
+      "name": "frozen wontons",
+      "other_names": [],
+      "names_zh": [
+        "未过期的一袋速冻馄饨"
+      ]
+    },
+    "white-mushroom": {
+      "name": "white button mushroom",
+      "other_names": [
+        "button mushroom",
+        "cremini"
+      ],
+      "names_zh": [
+        "白蘑菇"
+      ]
+    },
+    "chinese-yam": {
+      "name": "Chinese yam",
+      "other_names": [
+        "nagaimo",
+        "huai shan"
+      ],
+      "names_zh": [
+        "山药"
+      ]
+    },
+    "yellow-catfish": {
+      "name": "yellow catfish",
+      "other_names": [
+        "Chinese loach gurnard"
+      ],
+      "names_zh": [
+        "昂刺鱼或者沙光鱼"
+      ]
+    },
+    "scallion-ginger-sichuan-peppercorn-water": {
+      "name": "scallion ginger Sichuan peppercorn water",
+      "other_names": [],
+      "names_zh": [
+        "葱姜花椒水"
+      ]
+    },
+    "cooked-soybean-oil": {
+      "name": "cooked soybean oil",
+      "other_names": [],
+      "names_zh": [
+        "熟豆油"
+      ]
+    },
+    "dried-day-lily": {
+      "name": "dried day lily",
+      "other_names": [
+        "golden needle",
+        "dried golden needle"
+      ],
+      "names_zh": [
+        "黄花"
+      ]
+    },
+    "soaked-glass-noodles": {
+      "name": "soaked glass noodles",
+      "other_names": [
+        "soaked cellophane noodles",
+        "soaked bean vermicelli"
+      ],
+      "names_zh": [
+        "泡好的粉丝"
+      ]
+    },
+    "laver": {
+      "name": "laver",
+      "other_names": [
+        "nori",
+        "dried seaweed"
+      ],
+      "names_zh": [
+        "紫菜"
+      ]
+    },
+    "vegetable-stock": {
+      "name": "vegetable stock",
+      "other_names": [],
+      "names_zh": [
+        "蔬菜高汤"
+      ]
+    },
+    "beef-stock": {
+      "name": "beef stock",
+      "other_names": [
+        "beef broth"
+      ],
+      "names_zh": [
+        "牛肉高汤"
+      ]
+    },
+    "lamb-or-lamb-offal": {
+      "name": "lamb or lamb offal",
+      "other_names": [],
+      "names_zh": [
+        "羊肉或羊杂"
+      ]
+    },
+    "adzuki-beans": {
+      "name": "adzuki beans",
+      "other_names": [
+        "red beans"
+      ],
+      "names_zh": [
+        "红豆"
+      ]
+    },
+    "barley": {
+      "name": "pearl barley",
+      "other_names": [],
+      "names_zh": [
+        "薏米"
+      ]
+    },
+    "black-rice": {
+      "name": "black rice",
+      "other_names": [],
+      "names_zh": [
+        "黑米"
+      ]
+    },
+    "lotus-seeds": {
+      "name": "lotus seeds",
+      "other_names": [],
+      "names_zh": [
+        "莲子"
+      ]
+    },
+    "mung-beans": {
+      "name": "mung beans",
+      "other_names": [],
+      "names_zh": [
+        "绿豆"
+      ]
+    },
+    "soybeans": {
+      "name": "soybeans",
+      "other_names": [],
+      "names_zh": [
+        "黄豆"
+      ]
+    },
+    "kidney-beans": {
+      "name": "kidney beans",
+      "other_names": [],
+      "names_zh": [
+        "红腰豆"
+      ]
+    },
+    "chestnuts": {
+      "name": "chestnuts",
+      "other_names": [],
+      "names_zh": [
+        "栗子"
+      ]
+    },
+    "shelled-walnuts": {
+      "name": "shelled walnuts",
+      "other_names": [],
+      "names_zh": [
+        "去壳核桃"
+      ]
+    },
+    "squab": {
+      "name": "squab",
+      "other_names": [
+        "young pigeon"
+      ],
+      "names_zh": [
+        "乳鸽"
+      ]
+    },
+    "mixed-mushrooms": {
+      "name": "mixed mushrooms",
+      "other_names": [],
+      "names_zh": [
+        "菌菇"
+      ]
+    },
+    "snow-fungus": {
+      "name": "snow fungus",
+      "other_names": [
+        "white fungus",
+        "tremella"
+      ],
+      "names_zh": [
+        "银耳"
+      ]
+    },
+    "lotus-seeds-deveined": {
+      "name": "deveined lotus seeds",
+      "other_names": [],
+      "names_zh": [
+        "去心莲子"
+      ]
+    },
+    "flavoring-seasoning": {
+      "name": "flavoring seasoning",
+      "other_names": [],
+      "names_zh": [
+        "风味调料"
+      ]
+    },
+    "pea-starch": {
+      "name": "pea starch",
+      "other_names": [],
+      "names_zh": [
+        "豌豆淀粉"
+      ]
+    },
+    "whole-wheat-flour": {
+      "name": "whole wheat flour",
+      "other_names": [],
+      "names_zh": [
+        "全麦面粉"
+      ]
+    },
+    "roasted-chickpea-flour": {
+      "name": "roasted chickpea flour",
+      "other_names": [
+        "roasted gram flour"
+      ],
+      "names_zh": [
+        "烤鹰嘴豆粉— 可用炒熟的鹰嘴豆磨粉替代"
+      ]
+    },
+    "mustard-oil": {
+      "name": "mustard oil",
+      "other_names": [],
+      "names_zh": [
+        "芥末油— 可用其他食用油替代"
+      ]
+    },
+    "black-salt": {
+      "name": "black salt",
+      "other_names": [
+        "kala namak"
+      ],
+      "names_zh": [
+        "印度黑盐— 可用普通盐替代"
+      ]
+    },
+    "ghee-or-butter": {
+      "name": "ghee or butter",
+      "other_names": [],
+      "names_zh": [
+        "酥油或黄油"
+      ]
+    },
+    "black-or-white-sesame-seeds": {
+      "name": "black or white sesame seeds",
+      "other_names": [],
+      "names_zh": [
+        "黑芝麻或白芝麻"
+      ]
+    },
+    "cilantro-leaves": {
+      "name": "cilantro leaves",
+      "other_names": [],
+      "names_zh": [
+        "香菜叶"
+      ]
+    },
+    "basmati-rice": {
+      "name": "basmati rice",
+      "other_names": [],
+      "names_zh": [
+        "巴斯马蒂长粒香米",
+        "巴斯马蒂香米或普通大米"
+      ]
+    },
+    "mint-leaves": {
+      "name": "mint leaves",
+      "other_names": [
+        "fresh mint"
+      ],
+      "names_zh": [
+        "薄荷叶"
+      ]
+    },
+    "saffron": {
+      "name": "saffron",
+      "other_names": [],
+      "names_zh": [
+        "藏红花— 可用食用黄色素替代"
+      ]
+    },
+    "dough": {
+      "name": "dough",
+      "other_names": [],
+      "names_zh": [
+        "面团"
+      ]
+    },
+    "cured-meat": {
+      "name": "cured meat",
+      "other_names": [
+        "salted pork",
+        "Chinese cured meat"
+      ],
+      "names_zh": [
+        "咸肉"
+      ]
+    },
+    "bread-flour-or-all-purpose-flour": {
+      "name": "bread flour or all-purpose flour",
+      "other_names": [],
+      "names_zh": [
+        "高筋或中筋面粉"
+      ]
+    },
+    "dry-yeast": {
+      "name": "dry yeast",
+      "other_names": [],
+      "names_zh": [
+        "干酵母",
+        "安琪干酵母粉"
+      ]
+    },
+    "vital-wheat-gluten": {
+      "name": "vital wheat gluten",
+      "other_names": [],
+      "names_zh": [
+        "谷朊粉"
+      ]
+    },
+    "pasta-sauce": {
+      "name": "pasta sauce",
+      "other_names": [],
+      "names_zh": [
+        "意大利面酱"
+      ]
+    },
+    "frozen-peeled-shrimp": {
+      "name": "frozen peeled shrimp",
+      "other_names": [],
+      "names_zh": [
+        "冷冻去皮基围虾"
+      ]
+    },
+    "canned-luncheon-meat": {
+      "name": "canned luncheon meat",
+      "other_names": [],
+      "names_zh": [
+        "午餐肉罐头"
+      ]
+    },
+    "fried-egg": {
+      "name": "fried egg",
+      "other_names": [],
+      "names_zh": [
+        "煎蛋或太阳蛋"
+      ]
+    },
+    "onsen-tamago": {
+      "name": "onsen tamago",
+      "other_names": [
+        "hot spring egg"
+      ],
+      "names_zh": [
+        "温泉蛋"
+      ]
+    },
+    "dashi": {
+      "name": "dashi",
+      "other_names": [
+        "Japanese soup stock"
+      ],
+      "names_zh": [
+        "出汁"
+      ]
+    },
+    "dried-noodles": {
+      "name": "dried noodles",
+      "other_names": [],
+      "names_zh": [
+        "挂面",
+        "干面条",
+        "挂面或者鲜面条也行"
+      ]
+    },
+    "frozen-green-peas": {
+      "name": "frozen green peas",
+      "other_names": [],
+      "names_zh": [
+        "冷冻青豆"
+      ]
+    },
+    "seaweed-flakes": {
+      "name": "seaweed flakes",
+      "other_names": [
+        "dried seaweed flakes"
+      ],
+      "names_zh": [
+        "海苔碎"
+      ]
+    },
+    "salad-dressing": {
+      "name": "salad dressing",
+      "other_names": [],
+      "names_zh": [
+        "喜欢的沙拉酱"
+      ]
+    },
+    "liangfen": {
+      "name": "jelly noodles",
+      "other_names": [
+        "starch jelly"
+      ],
+      "names_zh": [
+        "凉粉"
+      ]
+    },
+    "corn-oil": {
+      "name": "corn oil",
+      "other_names": [],
+      "names_zh": [
+        "玉米油"
+      ]
+    },
+    "coarse-chili-flakes": {
+      "name": "coarse chili flakes",
+      "other_names": [
+        "medium-coarse chili powder"
+      ],
+      "names_zh": [
+        "中粗辣椒面"
+      ]
+    },
+    "mineral-water": {
+      "name": "mineral water",
+      "other_names": [],
+      "names_zh": [
+        "矿泉水"
+      ]
+    },
+    "white-rice-cake": {
+      "name": "white rice cake",
+      "other_names": [
+        "bai guo"
+      ],
+      "names_zh": [
+        "白粿"
+      ]
+    },
+    "black-pepper-sauce": {
+      "name": "black pepper sauce",
+      "other_names": [],
+      "names_zh": [
+        "黑胡椒酱"
+      ]
+    },
+    "stir-fried-rice-noodles": {
+      "name": "stir-fried rice noodles",
+      "other_names": [],
+      "names_zh": [
+        "炒河粉"
+      ]
+    },
+    "wheat-gluten-puffs": {
+      "name": "wheat gluten puffs",
+      "other_names": [
+        "seitan puffs"
+      ],
+      "names_zh": [
+        "面筋块"
+      ]
+    },
+    "steamed-bun": {
+      "name": "steamed bun",
+      "other_names": [
+        "mantou"
+      ],
+      "names_zh": [
+        "馒头"
+      ]
+    },
+    "diced-meat": {
+      "name": "diced meat",
+      "other_names": [],
+      "names_zh": [
+        "肉丁"
+      ]
+    },
+    "noodles": {
+      "name": "noodles",
+      "other_names": [],
+      "names_zh": [
+        "面条",
+        "面"
+      ]
+    },
+    "noodle-toppings": {
+      "name": "noodle toppings",
+      "other_names": [
+        "garnish"
+      ],
+      "names_zh": [
+        "菜码"
+      ]
+    },
+    "alkaline-noodles": {
+      "name": "alkaline noodles",
+      "other_names": [
+        "lye water noodles"
+      ],
+      "names_zh": [
+        "热干面特有的碱水面"
+      ]
+    },
+    "pickled-long-beans": {
+      "name": "pickled cowpeas",
+      "other_names": [
+        "sour long beans"
+      ],
+      "names_zh": [
+        "酸豆角"
+      ]
+    },
+    "garlic-water": {
+      "name": "garlic water",
+      "other_names": [],
+      "names_zh": [
+        "蒜水"
+      ]
+    },
+    "meat-broth": {
+      "name": "meat broth",
+      "other_names": [
+        "meat stock"
+      ],
+      "names_zh": [
+        "肉汤汁"
+      ]
+    },
+    "dried-daikon": {
+      "name": "dried radish",
+      "other_names": [
+        "dried daikon"
+      ],
+      "names_zh": [
+        "萝卜干"
+      ]
+    },
+    "crushed-black-pepper": {
+      "name": "crushed black pepper",
+      "other_names": [],
+      "names_zh": [
+        "黑椒碎"
+      ]
+    },
+    "pork-cracklings": {
+      "name": "pork cracklings",
+      "other_names": [
+        "crispy pork fat"
+      ],
+      "names_zh": [
+        "猪油渣"
+      ]
+    },
+    "salted-butter": {
+      "name": "salted butter",
+      "other_names": [],
+      "names_zh": [
+        "有盐牛油"
+      ]
+    },
+    "salmon": {
+      "name": "salmon",
+      "other_names": [],
+      "names_zh": [
+        "三文鱼"
+      ]
+    },
+    "ritz-crackers": {
+      "name": "Ritz crackers",
+      "other_names": [],
+      "names_zh": [
+        "丽滋饼干"
+      ]
+    },
+    "northern-style-rice": {
+      "name": "northern-style rice",
+      "other_names": [
+        "northern Chinese rice"
+      ],
+      "names_zh": [
+        "北方大米"
+      ]
+    },
+    "red-kidney-beans": {
+      "name": "red kidney beans",
+      "other_names": [],
+      "names_zh": [
+        "红芸豆"
+      ]
+    },
+    "chopped-pickled-chili": {
+      "name": "chopped pickled chili pepper",
+      "other_names": [
+        "duo jiao"
+      ],
+      "names_zh": [
+        "剁椒"
+      ]
+    },
+    "scallion-oil": {
+      "name": "scallion oil",
+      "other_names": [
+        "red onion oil"
+      ],
+      "names_zh": [
+        "红葱油"
+      ]
+    },
+    "cooked-cured-meat": {
+      "name": "cooked cured meat",
+      "other_names": [
+        "cooked lap cheong"
+      ],
+      "names_zh": [
+        "煮熟的腊肉"
+      ]
+    },
+    "shadow-befri-jerky": {
+      "name": "Sichuan shadow beef jerky",
+      "other_names": [
+        "dengying beef shreds"
+      ],
+      "names_zh": [
+        "灯影牛肉丝"
+      ]
+    },
+    "packaged-luosifen": {
+      "name": "packaged luosifen",
+      "other_names": [
+        "packaged snail rice noodle kit"
+      ],
+      "names_zh": [
+        "袋装螺蛳粉一包"
+      ]
+    },
+    "snail-meat-packet": {
+      "name": "snail meat packet",
+      "other_names": [],
+      "names_zh": [
+        "螺蛳肉包"
+      ]
+    },
+    "soup-base-packet": {
+      "name": "soup base packet",
+      "other_names": [
+        "broth packet"
+      ],
+      "names_zh": [
+        "汤料包"
+      ]
+    },
+    "sour-bamboo-shoot-packet": {
+      "name": "sour bamboo shoot packet",
+      "other_names": [],
+      "names_zh": [
+        "酸笋包"
+      ]
+    },
+    "peanut-packet": {
+      "name": "peanut packet",
+      "other_names": [],
+      "names_zh": [
+        "花生包"
+      ]
+    },
+    "tofu-skin-packet": {
+      "name": "tofu skin packet",
+      "other_names": [],
+      "names_zh": [
+        "豆皮包"
+      ]
+    },
+    "vinegar-packet": {
+      "name": "vinegar packet",
+      "other_names": [],
+      "names_zh": [
+        "醋包"
+      ]
+    },
+    "soba-noodles": {
+      "name": "soba noodles",
+      "other_names": [
+        "buckwheat noodles"
+      ],
+      "names_zh": [
+        "荞麦面"
+      ]
+    },
+    "fern-root-noodles": {
+      "name": "fern root noodles",
+      "other_names": [
+        "juegen fen"
+      ],
+      "names_zh": [
+        "蕨根粉"
+      ]
+    },
+    "small-tangyuan": {
+      "name": "small glutinous rice balls",
+      "other_names": [
+        "mini tangyuan"
+      ],
+      "names_zh": [
+        "小汤圆"
+      ]
+    },
+    "fermented-rice-wine": {
+      "name": "fermented rice wine",
+      "other_names": [
+        "laozao"
+      ],
+      "names_zh": [
+        "醪糟"
+      ]
+    },
+    "chinese-chives": {
+      "name": "Chinese chives",
+      "other_names": [
+        "garlic chives"
+      ],
+      "names_zh": [
+        "韭菜"
+      ]
+    },
+    "shumai-wrappers": {
+      "name": "shumai wrappers",
+      "other_names": [],
+      "names_zh": [
+        "烧卖皮"
+      ]
+    },
+    "aspic": {
+      "name": "aspic",
+      "other_names": [
+        "meat jelly",
+        "pigskin jelly"
+      ],
+      "names_zh": [
+        "皮冻"
+      ]
+    },
+    "northeast-rice": {
+      "name": "Northeast rice",
+      "other_names": [
+        "Dongbei rice"
+      ],
+      "names_zh": [
+        "必备：东北米"
+      ]
+    },
+    "bonito-flakes": {
+      "name": "bonito flakes",
+      "other_names": [
+        "katsuobushi"
+      ],
+      "names_zh": [
+        "必备：鲣鱼海苔碎"
+      ]
+    },
+    "chickpeas": {
+      "name": "chickpeas",
+      "other_names": [
+        "garbanzo beans"
+      ],
+      "names_zh": [
+        "鹰嘴豆"
+      ]
+    },
+    "pomegranate-molasses": {
+      "name": "pomegranate molasses",
+      "other_names": [
+        "ground pomegranate"
+      ],
+      "names_zh": [
+        "石榴粉— 可用柠檬汁替代"
+      ]
+    },
+    "semi-dried-soba-noodles": {
+      "name": "semi-dried soba noodles",
+      "other_names": [],
+      "names_zh": [
+        "原料：半干荞麦面"
+      ]
+    },
+    "dried-wood-ear-mushroom": {
+      "name": "dried wood ear mushroom",
+      "other_names": [],
+      "names_zh": [
+        "干木耳"
+      ]
+    },
+    "radish": {
+      "name": "radish",
+      "other_names": [],
+      "names_zh": [
+        "萝卜"
+      ]
+    },
+    "glass-noodles": {
+      "name": "glass noodles",
+      "other_names": [
+        "cellophane noodles",
+        "vermicelli"
+      ],
+      "names_zh": [
+        "粉丝"
+      ]
+    },
+    "bottle-gourd": {
+      "name": "bottle gourd",
+      "other_names": [
+        "calabash",
+        "opponent gourd"
+      ],
+      "names_zh": [
+        "瓠瓜"
+      ]
+    },
+    "chickpea-flour": {
+      "name": "chickpea flour",
+      "other_names": [
+        "garbanzo bean flour"
+      ],
+      "names_zh": [
+        "鹰嘴豆粉"
+      ]
+    },
+    "black-wood-ear-mushroom": {
+      "name": "black wood ear mushroom",
+      "other_names": [],
+      "names_zh": [
+        "黑木耳"
+      ]
+    },
+    "lotus-root": {
+      "name": "lotus root",
+      "other_names": [],
+      "names_zh": [
+        "莲藕"
+      ]
+    },
+    "pine-nuts": {
+      "name": "pine nuts",
+      "other_names": [],
+      "names_zh": [
+        "熟松子仁"
+      ]
+    },
+    "olive-vegetable": {
+      "name": "olive vegetable",
+      "other_names": [
+        "Chaoshan olive paste"
+      ],
+      "names_zh": [
+        "橄榄菜"
+      ]
+    },
+    "leafy-greens": {
+      "name": "leafy greens",
+      "other_names": [],
+      "names_zh": [
+        "叶菜类蔬菜"
+      ]
+    },
+    "pumpkin": {
+      "name": "pumpkin",
+      "other_names": [],
+      "names_zh": [
+        "南瓜"
+      ]
+    },
+    "choy-sum": {
+      "name": "choy sum",
+      "other_names": [
+        "Chinese flowering cabbage"
+      ],
+      "names_zh": [
+        "新鲜菜心"
+      ]
+    },
+    "green-eggplant": {
+      "name": "green eggplant",
+      "other_names": [],
+      "names_zh": [
+        "青茄子"
+      ]
+    },
+    "tea-tree-mushroom": {
+      "name": "tea tree mushroom",
+      "other_names": [
+        "Agrocybe aegerita"
+      ],
+      "names_zh": [
+        "闽星茶树菇"
+      ]
+    },
+    "lettuce-leaves": {
+      "name": "lettuce leaves",
+      "other_names": [],
+      "names_zh": [
+        "莴笋叶"
+      ]
+    },
+    "water-spinach": {
+      "name": "water spinach",
+      "other_names": [
+        "kangkong",
+        "Malabar spinach"
+      ],
+      "names_zh": [
+        "空心菜"
+      ]
+    },
+    "unagi-sauce": {
+      "name": "unagi sauce",
+      "other_names": [
+        "eel sauce",
+        "teriyaki sauce"
+      ],
+      "names_zh": [
+        "蒲烧汁"
+      ]
+    },
+    "shimeji-mushroom": {
+      "name": "shimeji mushroom",
+      "other_names": [
+        "bunashimeji"
+      ],
+      "names_zh": [
+        "蟹味菇"
+      ]
+    },
+    "white-beech-mushroom": {
+      "name": "white beech mushroom",
+      "other_names": [
+        "white shimeji"
+      ],
+      "names_zh": [
+        "白玉菇"
+      ]
+    },
+    "edamame": {
+      "name": "edamame",
+      "other_names": [
+        "green soybeans"
+      ],
+      "names_zh": [
+        "毛豆"
+      ]
+    },
+    "dried-salted-plum": {
+      "name": "dried salted plum",
+      "other_names": [
+        "preserved plum"
+      ],
+      "names_zh": [
+        "话梅"
+      ]
+    },
+    "line-pepper": {
+      "name": "line pepper",
+      "other_names": [
+        "long thin green chili"
+      ],
+      "names_zh": [
+        "线椒"
+      ]
+    },
+    "long-green-pepper": {
+      "name": "long green pepper",
+      "other_names": [],
+      "names_zh": [
+        "长条青椒"
+      ]
+    },
+    "red-pointed-pepper": {
+      "name": "red pointed pepper",
+      "other_names": [],
+      "names_zh": [
+        "红尖椒"
+      ]
+    }
+  }
+}
