@@ -18,7 +18,7 @@ detail file before it is planned into a round.
 - [x] **LLM-1** Use llama-swap, with lease and unload
       ([detail](backlog/items/LLM-1.md)). Depends on: nothing; ranked after FMT-1.
 - [x] **ING-1** Reviewed ingredient dictionary ([detail](backlog/items/ING-1.md); 607 keys built, top-100 review sheet in `docs/ingredients-review.md`). Depends on: FMT-1, LLM-1.
-- [ ] **OUT-1** Checked JSON and Markdown output. Depends on: TXT-1, VAL-1, FMT-1, ING-1.
+- [x] **OUT-1** Checked JSON and Markdown output ([detail](backlog/items/OUT-1.md)). Depends on: TXT-1, VAL-1, FMT-1, ING-1.
 - [ ] **RUN-1** First full translation, 20 recipes read by the operator. Depends on: OUT-1.
 - [ ] **SYNC-1** Change detection and update mode. Depends on: OUT-1.
 - [ ] **SYNC-2** Daily job, publishing and watchdog. Depends on: RUN-1, SYNC-1.
